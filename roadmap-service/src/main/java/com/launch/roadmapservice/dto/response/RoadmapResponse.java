@@ -11,6 +11,7 @@ public class RoadmapResponse {
 	private String targetRole;
 	private String label;
 	private String status;
+	private String stack;
 
 	private Integer readiness;
 	private Integer overallProgress;
@@ -137,5 +138,12 @@ public class RoadmapResponse {
 
 	public void setProjects(List<String> projects) {
 		this.projects = projects;
+	}
+	public String getStack() {
+	    return stack;
+	}
+
+	public void setStack(String stack) {
+	    this.stack = stack;
 	}
 }

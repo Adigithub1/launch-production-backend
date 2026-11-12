@@ -1,0 +1,3665 @@
+{
+  "version": 1,
+  "license_note": "Books are LINK_ONLY metadata (no PDFs hosted) unless FREE_ONLINE. Videos/notes/PDFs must be your own or licensed for commercial use.",
+  "topics": {
+    "foundation-quantitative-aptitude": {
+      "title": "Quantitative Aptitude",
+      "roadmaps": [
+        "foundation"
+      ],
+      "books": [
+        {
+          "title": "Quantitative Aptitude for Competitive Examinations",
+          "author": "R.S. Aggarwal",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Quantitative+Aptitude+for+Competitive+Examinations+R.S.+Aggarwal"
+        },
+        {
+          "title": "How to Prepare for Quantitative Aptitude for the CAT",
+          "author": "Arun Sharma",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=How+to+Prepare+for+Quantitative+Aptitude+for+the+CAT+Arun+Sharma"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Quantitative+Aptitude"
+      },
+      "pdfs": []
+    },
+    "foundation-logical-reasoning": {
+      "title": "Logical Reasoning",
+      "roadmaps": [
+        "foundation"
+      ],
+      "books": [
+        {
+          "title": "A Modern Approach to Verbal & Non-Verbal Reasoning",
+          "author": "R.S. Aggarwal",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=A+Modern+Approach+to+Verbal+%26+Non-Verbal+Reasoning+R.S.+Aggarwal"
+        },
+        {
+          "title": "How to Prepare for Logical Reasoning for the CAT",
+          "author": "Arun Sharma",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=How+to+Prepare+for+Logical+Reasoning+for+the+CAT+Arun+Sharma"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Logical+Reasoning"
+      },
+      "pdfs": []
+    },
+    "foundation-verbal-ability": {
+      "title": "Verbal Ability",
+      "roadmaps": [
+        "foundation"
+      ],
+      "books": [
+        {
+          "title": "Word Power Made Easy",
+          "author": "Norman Lewis",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Word+Power+Made+Easy+Norman+Lewis"
+        },
+        {
+          "title": "High School English Grammar and Composition",
+          "author": "Wren & Martin",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=High+School+English+Grammar+and+Composition+Wren+%26+Martin"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Verbal+Ability"
+      },
+      "pdfs": []
+    },
+    "foundation-communication": {
+      "title": "Professional Communication",
+      "roadmaps": [
+        "foundation"
+      ],
+      "books": [
+        {
+          "title": "How to Win Friends and Influence People",
+          "author": "Dale Carnegie",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=How+to+Win+Friends+and+Influence+People+Dale+Carnegie"
+        },
+        {
+          "title": "Crucial Conversations",
+          "author": "Kerry Patterson et al.",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Crucial+Conversations+Kerry+Patterson+et+al."
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Professional+Communication"
+      },
+      "pdfs": []
+    },
+    "circuit-analysis": {
+      "title": "Circuit Analysis",
+      "roadmaps": [
+        "electrical-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Engineering Circuit Analysis",
+          "author": "Hayt & Kemmerly",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Engineering+Circuit+Analysis+Hayt+%26+Kemmerly"
+        },
+        {
+          "title": "Fundamentals of Electric Circuits",
+          "author": "Alexander & Sadiku",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Fundamentals+of+Electric+Circuits+Alexander+%26+Sadiku"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Circuit+Analysis"
+      },
+      "pdfs": []
+    },
+    "electrical-machines": {
+      "title": "Electrical Machines",
+      "roadmaps": [
+        "electrical-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Electric Machinery Fundamentals",
+          "author": "Stephen J. Chapman",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Electric+Machinery+Fundamentals+Stephen+J.+Chapman"
+        },
+        {
+          "title": "Electrical Machinery",
+          "author": "P.S. Bimbhra",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Electrical+Machinery+P.S.+Bimbhra"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Electrical+Machines"
+      },
+      "pdfs": []
+    },
+    "power-systems": {
+      "title": "Power Systems",
+      "roadmaps": [
+        "electrical-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Power System Analysis",
+          "author": "Grainger & Stevenson",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Power+System+Analysis+Grainger+%26+Stevenson"
+        },
+        {
+          "title": "Modern Power System Analysis",
+          "author": "Kothari & Nagrath",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Modern+Power+System+Analysis+Kothari+%26+Nagrath"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Power+Systems"
+      },
+      "pdfs": []
+    },
+    "protection-systems": {
+      "title": "Protection Systems",
+      "roadmaps": [
+        "electrical-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Power System Protection and Switchgear",
+          "author": "Badri Ram & Vishwakarma",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Power+System+Protection+and+Switchgear+Badri+Ram+%26+Vishwakarma"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Protection+Systems"
+      },
+      "pdfs": []
+    },
+    "autocad-electrical": {
+      "title": "AutoCAD Electrical",
+      "roadmaps": [
+        "electrical-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "AutoCAD Electrical Black Book",
+          "author": "Gaurav Verma",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=AutoCAD+Electrical+Black+Book+Gaurav+Verma"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+AutoCAD+Electrical"
+      },
+      "pdfs": []
+    },
+    "etap": {
+      "title": "ETAP",
+      "roadmaps": [
+        "electrical-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "ETAP official documentation",
+          "author": "Vendor",
+          "access": "FREE_ONLINE",
+          "url": "https://etap.com/"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+ETAP"
+      },
+      "pdfs": []
+    },
+    "plc-scada": {
+      "title": "PLC and SCADA",
+      "roadmaps": [
+        "electrical-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Programmable Logic Controllers",
+          "author": "Frank D. Petruzella",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Programmable+Logic+Controllers+Frank+D.+Petruzella"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+PLC+and+SCADA"
+      },
+      "pdfs": []
+    },
+    "electrical-system-design": {
+      "title": "Electrical System Design",
+      "roadmaps": [
+        "electrical-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Electrical Design Estimating and Costing",
+          "author": "Raina & Bhattacharya",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Electrical+Design+Estimating+and+Costing+Raina+%26+Bhattacharya"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Electrical+System+Design"
+      },
+      "pdfs": []
+    },
+    "substation-design": {
+      "title": "Substation Design",
+      "roadmaps": [
+        "electrical-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Electrical Power Transmission System Engineering",
+          "author": "Turan Gönen",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Electrical+Power+Transmission+System+Engineering+Turan+G%C3%B6nen"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Substation+Design"
+      },
+      "pdfs": []
+    },
+    "programming-foundations": {
+      "title": "Programming Foundations",
+      "roadmaps": [
+        "software-developer"
+      ],
+      "books": [
+        {
+          "title": "Head First Java",
+          "author": "Sierra & Bates",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Head+First+Java+Sierra+%26+Bates"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Programming+Foundations"
+      },
+      "pdfs": []
+    },
+    "data-structures": {
+      "title": "Data Structures and Algorithms",
+      "roadmaps": [
+        "software-developer"
+      ],
+      "books": [
+        {
+          "title": "Introduction to Algorithms",
+          "author": "Cormen, Leiserson, Rivest & Stein",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Introduction+to+Algorithms+Cormen%2C+Leiserson%2C+Rivest+%26+Stein"
+        },
+        {
+          "title": "Data Structures and Algorithms Made Easy",
+          "author": "Narasimha Karumanchi",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Data+Structures+and+Algorithms+Made+Easy+Narasimha+Karumanchi"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Data+Structures+and+Algorithms"
+      },
+      "pdfs": []
+    },
+    "databases": {
+      "title": "Databases and SQL",
+      "roadmaps": [
+        "software-developer"
+      ],
+      "books": [
+        {
+          "title": "Database System Concepts",
+          "author": "Silberschatz, Korth & Sudarshan",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Database+System+Concepts+Silberschatz%2C+Korth+%26+Sudarshan"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Databases+and+SQL"
+      },
+      "pdfs": []
+    },
+    "web-fundamentals": {
+      "title": "Web Fundamentals",
+      "roadmaps": [
+        "software-developer"
+      ],
+      "books": [
+        {
+          "title": "HTML and CSS: Design and Build Websites",
+          "author": "Jon Duckett",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=HTML+and+CSS%3A+Design+and+Build+Websites+Jon+Duckett"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Web+Fundamentals"
+      },
+      "pdfs": []
+    },
+    "java-spring": {
+      "title": "Java and Spring Boot",
+      "roadmaps": [
+        "software-developer"
+      ],
+      "books": [
+        {
+          "title": "Spring in Action",
+          "author": "Craig Walls",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Spring+in+Action+Craig+Walls"
+        },
+        {
+          "title": "Effective Java",
+          "author": "Joshua Bloch",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Effective+Java+Joshua+Bloch"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Java+and+Spring+Boot"
+      },
+      "pdfs": []
+    },
+    "react": {
+      "title": "React",
+      "roadmaps": [
+        "software-developer"
+      ],
+      "books": [
+        {
+          "title": "Learning React",
+          "author": "Banks & Porcello",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Learning+React+Banks+%26+Porcello"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+React"
+      },
+      "pdfs": []
+    },
+    "testing": {
+      "title": "Software Testing",
+      "roadmaps": [
+        "software-developer"
+      ],
+      "books": [
+        {
+          "title": "Software Testing",
+          "author": "Ron Patton",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Software+Testing+Ron+Patton"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Software+Testing"
+      },
+      "pdfs": []
+    },
+    "devops-basics": {
+      "title": "DevOps Basics",
+      "roadmaps": [
+        "software-developer"
+      ],
+      "books": [
+        {
+          "title": "The DevOps Handbook",
+          "author": "Gene Kim et al.",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=The+DevOps+Handbook+Gene+Kim+et+al."
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+DevOps+Basics"
+      },
+      "pdfs": []
+    },
+    "digital-electronics": {
+      "title": "Digital Electronics",
+      "roadmaps": [
+        "vlsi-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Digital Design",
+          "author": "M. Morris Mano",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Digital+Design+M.+Morris+Mano"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Digital+Electronics"
+      },
+      "pdfs": []
+    },
+    "cmos": {
+      "title": "CMOS Fundamentals",
+      "roadmaps": [
+        "vlsi-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "CMOS VLSI Design",
+          "author": "Weste & Harris",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=CMOS+VLSI+Design+Weste+%26+Harris"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+CMOS+Fundamentals"
+      },
+      "pdfs": []
+    },
+    "verilog": {
+      "title": "Verilog HDL",
+      "roadmaps": [
+        "vlsi-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Verilog HDL",
+          "author": "Samir Palnitkar",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Verilog+HDL+Samir+Palnitkar"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Verilog+HDL"
+      },
+      "pdfs": []
+    },
+    "systemverilog": {
+      "title": "SystemVerilog",
+      "roadmaps": [
+        "vlsi-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "SystemVerilog for Verification",
+          "author": "Chris Spear",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=SystemVerilog+for+Verification+Chris+Spear"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+SystemVerilog"
+      },
+      "pdfs": []
+    },
+    "rtl-design": {
+      "title": "RTL Design",
+      "roadmaps": [
+        "vlsi-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Advanced Digital Design with the Verilog HDL",
+          "author": "Michael D. Ciletti",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Advanced+Digital+Design+with+the+Verilog+HDL+Michael+D.+Ciletti"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+RTL+Design"
+      },
+      "pdfs": []
+    },
+    "sta": {
+      "title": "Static Timing Analysis",
+      "roadmaps": [
+        "vlsi-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Static Timing Analysis for Nanometer Designs",
+          "author": "Bhasker & Chadha",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Static+Timing+Analysis+for+Nanometer+Designs+Bhasker+%26+Chadha"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Static+Timing+Analysis"
+      },
+      "pdfs": []
+    },
+    "physical-design": {
+      "title": "Physical Design",
+      "roadmaps": [
+        "vlsi-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "VLSI Physical Design: From Graph Partitioning to Timing Closure",
+          "author": "Kahng, Lienig, Markov & Hu",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=VLSI+Physical+Design%3A+From+Graph+Partitioning+to+Timing+Closure+Kahng%2C+Lienig%2C+Markov+%26+Hu"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Physical+Design"
+      },
+      "pdfs": []
+    },
+    "verification": {
+      "title": "Functional Verification",
+      "roadmaps": [
+        "vlsi-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Writing Testbenches using SystemVerilog",
+          "author": "Janick Bergeron",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Writing+Testbenches+using+SystemVerilog+Janick+Bergeron"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Functional+Verification"
+      },
+      "pdfs": []
+    },
+    "engineering-mechanics": {
+      "title": "Engineering Mechanics",
+      "roadmaps": [
+        "mechanical-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Engineering Mechanics: Statics",
+          "author": "Meriam & Kraige",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Engineering+Mechanics%3A+Statics+Meriam+%26+Kraige"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Engineering+Mechanics"
+      },
+      "pdfs": []
+    },
+    "strength-materials": {
+      "title": "Strength of Materials",
+      "roadmaps": [
+        "mechanical-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Mechanics of Materials",
+          "author": "Beer & Johnston",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Mechanics+of+Materials+Beer+%26+Johnston"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Strength+of+Materials"
+      },
+      "pdfs": []
+    },
+    "machine-design": {
+      "title": "Machine Design",
+      "roadmaps": [
+        "mechanical-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Shigley's Mechanical Engineering Design",
+          "author": "Budynas & Nisbett",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Shigley%27s+Mechanical+Engineering+Design+Budynas+%26+Nisbett"
+        },
+        {
+          "title": "Design of Machine Elements",
+          "author": "V.B. Bhandari",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Design+of+Machine+Elements+V.B.+Bhandari"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Machine+Design"
+      },
+      "pdfs": []
+    },
+    "cad": {
+      "title": "CAD Modelling",
+      "roadmaps": [
+        "mechanical-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Machine Drawing",
+          "author": "N.D. Bhatt",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Machine+Drawing+N.D.+Bhatt"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+CAD+Modelling"
+      },
+      "pdfs": []
+    },
+    "solidworks": {
+      "title": "SolidWorks",
+      "roadmaps": [
+        "mechanical-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "SOLIDWORKS Black Book",
+          "author": "Gaurav Verma",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=SOLIDWORKS+Black+Book+Gaurav+Verma"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+SolidWorks"
+      },
+      "pdfs": []
+    },
+    "fea": {
+      "title": "Finite Element Analysis",
+      "roadmaps": [
+        "mechanical-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "A First Course in the Finite Element Method",
+          "author": "Daryl L. Logan",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=A+First+Course+in+the+Finite+Element+Method+Daryl+L.+Logan"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Finite+Element+Analysis"
+      },
+      "pdfs": []
+    },
+    "manufacturing": {
+      "title": "Manufacturing Processes",
+      "roadmaps": [
+        "mechanical-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Manufacturing Engineering and Technology",
+          "author": "Kalpakjian & Schmid",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Manufacturing+Engineering+and+Technology+Kalpakjian+%26+Schmid"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Manufacturing+Processes"
+      },
+      "pdfs": []
+    },
+    "gd-t": {
+      "title": "GD&T",
+      "roadmaps": [
+        "mechanical-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Geometric Dimensioning and Tolerancing for Mechanical Design",
+          "author": "Gene R. Cogorno",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Geometric+Dimensioning+and+Tolerancing+for+Mechanical+Design+Gene+R.+Cogorno"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+GD%26T"
+      },
+      "pdfs": []
+    },
+    "engineering-drawing": {
+      "title": "Engineering Drawing",
+      "roadmaps": [
+        "civil-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Engineering Drawing",
+          "author": "N.D. Bhatt",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Engineering+Drawing+N.D.+Bhatt"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Engineering+Drawing"
+      },
+      "pdfs": []
+    },
+    "structural-analysis": {
+      "title": "Structural Analysis",
+      "roadmaps": [
+        "civil-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Structural Analysis",
+          "author": "R.C. Hibbeler",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Structural+Analysis+R.C.+Hibbeler"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Structural+Analysis"
+      },
+      "pdfs": []
+    },
+    "rcc": {
+      "title": "RCC Design",
+      "roadmaps": [
+        "civil-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Limit State Design of Reinforced Concrete",
+          "author": "P.C. Varghese",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Limit+State+Design+of+Reinforced+Concrete+P.C.+Varghese"
+        },
+        {
+          "title": "Reinforced Concrete Design",
+          "author": "Pillai & Menon",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Reinforced+Concrete+Design+Pillai+%26+Menon"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+RCC+Design"
+      },
+      "pdfs": []
+    },
+    "steel-design": {
+      "title": "Steel Design",
+      "roadmaps": [
+        "civil-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Design of Steel Structures",
+          "author": "S.K. Duggal",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Design+of+Steel+Structures+S.K.+Duggal"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Steel+Design"
+      },
+      "pdfs": []
+    },
+    "autocad-civil": {
+      "title": "AutoCAD Civil",
+      "roadmaps": [
+        "civil-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "AutoCAD Civil official documentation",
+          "author": "Vendor",
+          "access": "FREE_ONLINE",
+          "url": "https://help.autodesk.com/"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+AutoCAD+Civil"
+      },
+      "pdfs": []
+    },
+    "staad-pro": {
+      "title": "STAAD.Pro",
+      "roadmaps": [
+        "civil-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "STAAD.Pro official documentation",
+          "author": "Vendor",
+          "access": "FREE_ONLINE",
+          "url": "https://docs.bentley.com/"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+STAAD.Pro"
+      },
+      "pdfs": []
+    },
+    "quantity-survey": {
+      "title": "Quantity Surveying",
+      "roadmaps": [
+        "civil-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Estimating and Costing in Civil Engineering",
+          "author": "B.N. Dutta",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Estimating+and+Costing+in+Civil+Engineering+B.N.+Dutta"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Quantity+Surveying"
+      },
+      "pdfs": []
+    },
+    "project-planning": {
+      "title": "Construction Project Planning",
+      "roadmaps": [
+        "civil-design-engineer"
+      ],
+      "books": [
+        {
+          "title": "Construction Planning, Equipment, and Methods",
+          "author": "Peurifoy et al.",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Construction+Planning%2C+Equipment%2C+and+Methods+Peurifoy+et+al."
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Construction+Project+Planning"
+      },
+      "pdfs": []
+    },
+    "computer-fundamentals": {
+      "title": "Computer Fundamentals",
+      "roadmaps": [
+        "bca-full-stack-developer"
+      ],
+      "books": [
+        {
+          "title": "Computer Fundamentals",
+          "author": "Pradeep K. Sinha",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Computer+Fundamentals+Pradeep+K.+Sinha"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Computer+Fundamentals"
+      },
+      "pdfs": []
+    },
+    "c-programming": {
+      "title": "C Programming",
+      "roadmaps": [
+        "bca-full-stack-developer"
+      ],
+      "books": [
+        {
+          "title": "The C Programming Language",
+          "author": "Kernighan & Ritchie",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=The+C+Programming+Language+Kernighan+%26+Ritchie"
+        },
+        {
+          "title": "Let Us C",
+          "author": "Yashavant Kanetkar",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Let+Us+C+Yashavant+Kanetkar"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+C+Programming"
+      },
+      "pdfs": []
+    },
+    "oop-java": {
+      "title": "OOP with Java",
+      "roadmaps": [
+        "bca-full-stack-developer"
+      ],
+      "books": [
+        {
+          "title": "Java: The Complete Reference",
+          "author": "Herbert Schildt",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Java%3A+The+Complete+Reference+Herbert+Schildt"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+OOP+with+Java"
+      },
+      "pdfs": []
+    },
+    "dbms-sql": {
+      "title": "DBMS and SQL",
+      "roadmaps": [
+        "bca-full-stack-developer"
+      ],
+      "books": [
+        {
+          "title": "Database System Concepts",
+          "author": "Silberschatz, Korth & Sudarshan",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Database+System+Concepts+Silberschatz%2C+Korth+%26+Sudarshan"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+DBMS+and+SQL"
+      },
+      "pdfs": []
+    },
+    "html-css-js": {
+      "title": "HTML CSS JavaScript",
+      "roadmaps": [
+        "bca-full-stack-developer"
+      ],
+      "books": [
+        {
+          "title": "HTML and CSS: Design and Build Websites",
+          "author": "Jon Duckett",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=HTML+and+CSS%3A+Design+and+Build+Websites+Jon+Duckett"
+        },
+        {
+          "title": "Eloquent JavaScript",
+          "author": "Marijn Haverbeke",
+          "access": "FREE_ONLINE",
+          "url": "https://eloquentjavascript.net/"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+HTML+CSS+JavaScript"
+      },
+      "pdfs": []
+    },
+    "react-bca": {
+      "title": "React",
+      "roadmaps": [
+        "bca-full-stack-developer"
+      ],
+      "books": [
+        {
+          "title": "Learning React",
+          "author": "Banks & Porcello",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Learning+React+Banks+%26+Porcello"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+React"
+      },
+      "pdfs": []
+    },
+    "spring-boot-bca": {
+      "title": "Spring Boot",
+      "roadmaps": [
+        "bca-full-stack-developer"
+      ],
+      "books": [
+        {
+          "title": "Spring in Action",
+          "author": "Craig Walls",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Spring+in+Action+Craig+Walls"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Spring+Boot"
+      },
+      "pdfs": []
+    },
+    "fullstack-project": {
+      "title": "Full Stack Integration",
+      "roadmaps": [
+        "bca-full-stack-developer"
+      ],
+      "books": [],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Full+Stack+Integration"
+      },
+      "pdfs": []
+    },
+    "marketing-fundamentals": {
+      "title": "Marketing Fundamentals",
+      "roadmaps": [
+        "mba-marketing-manager"
+      ],
+      "books": [
+        {
+          "title": "Marketing Management",
+          "author": "Kotler & Keller",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Marketing+Management+Kotler+%26+Keller"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Marketing+Fundamentals"
+      },
+      "pdfs": []
+    },
+    "consumer-behaviour": {
+      "title": "Consumer Behaviour",
+      "roadmaps": [
+        "mba-marketing-manager"
+      ],
+      "books": [
+        {
+          "title": "Consumer Behavior",
+          "author": "Schiffman & Kanuk",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Consumer+Behavior+Schiffman+%26+Kanuk"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Consumer+Behaviour"
+      },
+      "pdfs": []
+    },
+    "market-research": {
+      "title": "Market Research",
+      "roadmaps": [
+        "mba-marketing-manager"
+      ],
+      "books": [
+        {
+          "title": "Marketing Research: An Applied Orientation",
+          "author": "Naresh K. Malhotra",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Marketing+Research%3A+An+Applied+Orientation+Naresh+K.+Malhotra"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Market+Research"
+      },
+      "pdfs": []
+    },
+    "segmentation-positioning": {
+      "title": "Segmentation and Positioning",
+      "roadmaps": [
+        "mba-marketing-manager"
+      ],
+      "books": [
+        {
+          "title": "Positioning: The Battle for Your Mind",
+          "author": "Ries & Trout",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Positioning%3A+The+Battle+for+Your+Mind+Ries+%26+Trout"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Segmentation+and+Positioning"
+      },
+      "pdfs": []
+    },
+    "brand-management": {
+      "title": "Brand Management",
+      "roadmaps": [
+        "mba-marketing-manager"
+      ],
+      "books": [
+        {
+          "title": "Strategic Brand Management",
+          "author": "Kevin Lane Keller",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Strategic+Brand+Management+Kevin+Lane+Keller"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Brand+Management"
+      },
+      "pdfs": []
+    },
+    "digital-marketing": {
+      "title": "Digital Marketing",
+      "roadmaps": [
+        "mba-marketing-manager"
+      ],
+      "books": [
+        {
+          "title": "Marketing 4.0",
+          "author": "Kotler, Kartajaya & Setiawan",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Marketing+4.0+Kotler%2C+Kartajaya+%26+Setiawan"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Digital+Marketing"
+      },
+      "pdfs": []
+    },
+    "seo-sem": {
+      "title": "SEO and SEM",
+      "roadmaps": [
+        "mba-marketing-manager"
+      ],
+      "books": [
+        {
+          "title": "The Art of SEO",
+          "author": "Enge, Spencer & Stricchiola",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=The+Art+of+SEO+Enge%2C+Spencer+%26+Stricchiola"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+SEO+and+SEM"
+      },
+      "pdfs": []
+    },
+    "marketing-analytics": {
+      "title": "Marketing Analytics",
+      "roadmaps": [
+        "mba-marketing-manager"
+      ],
+      "books": [
+        {
+          "title": "Marketing Analytics: Data-Driven Techniques with Microsoft Excel",
+          "author": "Wayne L. Winston",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Marketing+Analytics%3A+Data-Driven+Techniques+with+Microsoft+Excel+Wayne+L.+Winston"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Marketing+Analytics"
+      },
+      "pdfs": []
+    },
+    "campaign-management": {
+      "title": "Campaign Management",
+      "roadmaps": [
+        "mba-marketing-manager"
+      ],
+      "books": [
+        {
+          "title": "Contagious: Why Things Catch On",
+          "author": "Jonah Berger",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Contagious%3A+Why+Things+Catch+On+Jonah+Berger"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Campaign+Management"
+      },
+      "pdfs": []
+    },
+    "accounting-managers": {
+      "title": "Accounting for Managers",
+      "roadmaps": [
+        "mba-finance-analyst"
+      ],
+      "books": [
+        {
+          "title": "Financial Intelligence",
+          "author": "Berman & Knight",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Financial+Intelligence+Berman+%26+Knight"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Accounting+for+Managers"
+      },
+      "pdfs": []
+    },
+    "corporate-finance": {
+      "title": "Corporate Finance",
+      "roadmaps": [
+        "mba-finance-analyst"
+      ],
+      "books": [
+        {
+          "title": "Principles of Corporate Finance",
+          "author": "Brealey, Myers & Allen",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Principles+of+Corporate+Finance+Brealey%2C+Myers+%26+Allen"
+        },
+        {
+          "title": "Financial Management",
+          "author": "Prasanna Chandra",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Financial+Management+Prasanna+Chandra"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Corporate+Finance"
+      },
+      "pdfs": []
+    },
+    "financial-markets": {
+      "title": "Financial Markets",
+      "roadmaps": [
+        "mba-finance-analyst"
+      ],
+      "books": [
+        {
+          "title": "Financial Markets and Institutions",
+          "author": "Mishkin & Eakins",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Financial+Markets+and+Institutions+Mishkin+%26+Eakins"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Financial+Markets"
+      },
+      "pdfs": []
+    },
+    "financial-modelling": {
+      "title": "Financial Modelling in Excel",
+      "roadmaps": [
+        "mba-finance-analyst"
+      ],
+      "books": [
+        {
+          "title": "Financial Modeling",
+          "author": "Simon Benninga",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Financial+Modeling+Simon+Benninga"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Financial+Modelling+in+Excel"
+      },
+      "pdfs": []
+    },
+    "valuation": {
+      "title": "Business Valuation",
+      "roadmaps": [
+        "mba-finance-analyst"
+      ],
+      "books": [
+        {
+          "title": "Investment Valuation",
+          "author": "Aswath Damodaran",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Investment+Valuation+Aswath+Damodaran"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Business+Valuation"
+      },
+      "pdfs": []
+    },
+    "risk-management": {
+      "title": "Financial Risk Management",
+      "roadmaps": [
+        "mba-finance-analyst"
+      ],
+      "books": [
+        {
+          "title": "Risk Management and Financial Institutions",
+          "author": "John C. Hull",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Risk+Management+and+Financial+Institutions+John+C.+Hull"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Financial+Risk+Management"
+      },
+      "pdfs": []
+    },
+    "powerbi-finance": {
+      "title": "Power BI for Finance",
+      "roadmaps": [
+        "mba-finance-analyst"
+      ],
+      "books": [
+        {
+          "title": "The Definitive Guide to DAX",
+          "author": "Russo & Ferrari",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=The+Definitive+Guide+to+DAX+Russo+%26+Ferrari"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Power+BI+for+Finance"
+      },
+      "pdfs": []
+    },
+    "investment-analysis": {
+      "title": "Investment Analysis",
+      "roadmaps": [
+        "mba-finance-analyst"
+      ],
+      "books": [
+        {
+          "title": "The Intelligent Investor",
+          "author": "Benjamin Graham",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=The+Intelligent+Investor+Benjamin+Graham"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Investment+Analysis"
+      },
+      "pdfs": []
+    },
+    "ob": {
+      "title": "Organizational Behaviour",
+      "roadmaps": [
+        "mba-hr-manager"
+      ],
+      "books": [
+        {
+          "title": "Organizational Behavior",
+          "author": "Robbins & Judge",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Organizational+Behavior+Robbins+%26+Judge"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Organizational+Behaviour"
+      },
+      "pdfs": []
+    },
+    "hrm": {
+      "title": "Human Resource Management",
+      "roadmaps": [
+        "mba-hr-manager"
+      ],
+      "books": [
+        {
+          "title": "Human Resource Management",
+          "author": "Gary Dessler",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Human+Resource+Management+Gary+Dessler"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Human+Resource+Management"
+      },
+      "pdfs": []
+    },
+    "talent-acquisition": {
+      "title": "Talent Acquisition",
+      "roadmaps": [
+        "mba-hr-manager"
+      ],
+      "books": [
+        {
+          "title": "Who: The A Method for Hiring",
+          "author": "Smart & Street",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Who%3A+The+A+Method+for+Hiring+Smart+%26+Street"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Talent+Acquisition"
+      },
+      "pdfs": []
+    },
+    "learning-development": {
+      "title": "Learning and Development",
+      "roadmaps": [
+        "mba-hr-manager"
+      ],
+      "books": [
+        {
+          "title": "Make It Stick",
+          "author": "Brown, Roediger & McDaniel",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Make+It+Stick+Brown%2C+Roediger+%26+McDaniel"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Learning+and+Development"
+      },
+      "pdfs": []
+    },
+    "performance-management": {
+      "title": "Performance Management",
+      "roadmaps": [
+        "mba-hr-manager"
+      ],
+      "books": [
+        {
+          "title": "Performance Management",
+          "author": "Herman Aguinis",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Performance+Management+Herman+Aguinis"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Performance+Management"
+      },
+      "pdfs": []
+    },
+    "labour-law": {
+      "title": "Labour Law and Compliance",
+      "roadmaps": [
+        "mba-hr-manager"
+      ],
+      "books": [
+        {
+          "title": "Industrial Relations and Labour Laws",
+          "author": "S.C. Srivastava",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Industrial+Relations+and+Labour+Laws+S.C.+Srivastava"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Labour+Law+and+Compliance"
+      },
+      "pdfs": []
+    },
+    "hr-analytics": {
+      "title": "HR Analytics",
+      "roadmaps": [
+        "mba-hr-manager"
+      ],
+      "books": [
+        {
+          "title": "Predictive HR Analytics",
+          "author": "Edwards & Edwards",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Predictive+HR+Analytics+Edwards+%26+Edwards"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+HR+Analytics"
+      },
+      "pdfs": []
+    },
+    "employee-relations": {
+      "title": "Employee Relations",
+      "roadmaps": [
+        "mba-hr-manager"
+      ],
+      "books": [
+        {
+          "title": "Industrial Relations and Labour Laws",
+          "author": "S.C. Srivastava",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Industrial+Relations+and+Labour+Laws+S.C.+Srivastava"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Employee+Relations"
+      },
+      "pdfs": []
+    },
+    "business-statistics": {
+      "title": "Business Statistics",
+      "roadmaps": [
+        "mba-business-analyst"
+      ],
+      "books": [
+        {
+          "title": "Statistics for Business and Economics",
+          "author": "Anderson, Sweeney & Williams",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Statistics+for+Business+and+Economics+Anderson%2C+Sweeney+%26+Williams"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Business+Statistics"
+      },
+      "pdfs": []
+    },
+    "excel-analytics": {
+      "title": "Excel for Analytics",
+      "roadmaps": [
+        "mba-business-analyst"
+      ],
+      "books": [
+        {
+          "title": "Microsoft Excel Data Analysis and Business Modeling",
+          "author": "Wayne L. Winston",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Microsoft+Excel+Data+Analysis+and+Business+Modeling+Wayne+L.+Winston"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Excel+for+Analytics"
+      },
+      "pdfs": []
+    },
+    "sql-business": {
+      "title": "SQL for Business",
+      "roadmaps": [
+        "mba-business-analyst"
+      ],
+      "books": [
+        {
+          "title": "Learning SQL",
+          "author": "Alan Beaulieu",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Learning+SQL+Alan+Beaulieu"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+SQL+for+Business"
+      },
+      "pdfs": []
+    },
+    "powerbi-business": {
+      "title": "Power BI",
+      "roadmaps": [
+        "mba-business-analyst"
+      ],
+      "books": [
+        {
+          "title": "The Definitive Guide to DAX",
+          "author": "Russo & Ferrari",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=The+Definitive+Guide+to+DAX+Russo+%26+Ferrari"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Power+BI"
+      },
+      "pdfs": []
+    },
+    "requirements": {
+      "title": "Requirements Analysis",
+      "roadmaps": [
+        "mba-business-analyst"
+      ],
+      "books": [
+        {
+          "title": "BABOK Guide",
+          "author": "IIBA",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=BABOK+Guide+IIBA"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Requirements+Analysis"
+      },
+      "pdfs": []
+    },
+    "process-modelling": {
+      "title": "Process Modelling",
+      "roadmaps": [
+        "mba-business-analyst"
+      ],
+      "books": [
+        {
+          "title": "Fundamentals of Business Process Management",
+          "author": "Dumas, La Rosa, Mendling & Reijers",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Fundamentals+of+Business+Process+Management+Dumas%2C+La+Rosa%2C+Mendling+%26+Reijers"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Process+Modelling"
+      },
+      "pdfs": []
+    },
+    "agile-ba": {
+      "title": "Agile Business Analysis",
+      "roadmaps": [
+        "mba-business-analyst"
+      ],
+      "books": [
+        {
+          "title": "User Stories Applied",
+          "author": "Mike Cohn",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=User+Stories+Applied+Mike+Cohn"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Agile+Business+Analysis"
+      },
+      "pdfs": []
+    },
+    "business-case": {
+      "title": "Business Case Development",
+      "roadmaps": [
+        "mba-business-analyst"
+      ],
+      "books": [
+        {
+          "title": "Good Strategy Bad Strategy",
+          "author": "Richard Rumelt",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Good+Strategy+Bad+Strategy+Richard+Rumelt"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Business+Case+Development"
+      },
+      "pdfs": []
+    },
+    "management-principles": {
+      "title": "Principles of Management",
+      "roadmaps": [
+        "bba-business-development"
+      ],
+      "books": [
+        {
+          "title": "Essentials of Management",
+          "author": "Koontz & Weihrich",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Essentials+of+Management+Koontz+%26+Weihrich"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Principles+of+Management"
+      },
+      "pdfs": []
+    },
+    "business-communication": {
+      "title": "Business Communication",
+      "roadmaps": [
+        "bba-business-development"
+      ],
+      "books": [
+        {
+          "title": "Business Communication Today",
+          "author": "Bovée & Thill",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Business+Communication+Today+Bov%C3%A9e+%26+Thill"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Business+Communication"
+      },
+      "pdfs": []
+    },
+    "sales-fundamentals": {
+      "title": "Sales Fundamentals",
+      "roadmaps": [
+        "bba-business-development"
+      ],
+      "books": [
+        {
+          "title": "SPIN Selling",
+          "author": "Neil Rackham",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=SPIN+Selling+Neil+Rackham"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Sales+Fundamentals"
+      },
+      "pdfs": []
+    },
+    "market-research-bba": {
+      "title": "Market Research",
+      "roadmaps": [
+        "bba-business-development"
+      ],
+      "books": [
+        {
+          "title": "Marketing Research: An Applied Orientation",
+          "author": "Naresh K. Malhotra",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Marketing+Research%3A+An+Applied+Orientation+Naresh+K.+Malhotra"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Market+Research"
+      },
+      "pdfs": []
+    },
+    "crm-bba": {
+      "title": "CRM Fundamentals",
+      "roadmaps": [
+        "bba-business-development"
+      ],
+      "books": [
+        {
+          "title": "Customer Relationship Management",
+          "author": "Francis Buttle",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Customer+Relationship+Management+Francis+Buttle"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+CRM+Fundamentals"
+      },
+      "pdfs": []
+    },
+    "negotiation": {
+      "title": "Negotiation Skills",
+      "roadmaps": [
+        "bba-business-development"
+      ],
+      "books": [
+        {
+          "title": "Getting to Yes",
+          "author": "Fisher & Ury",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Getting+to+Yes+Fisher+%26+Ury"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Negotiation+Skills"
+      },
+      "pdfs": []
+    },
+    "business-analytics-bba": {
+      "title": "Business Analytics Basics",
+      "roadmaps": [
+        "bba-business-development"
+      ],
+      "books": [
+        {
+          "title": "Data Science for Business",
+          "author": "Provost & Fawcett",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Data+Science+for+Business+Provost+%26+Fawcett"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Business+Analytics+Basics"
+      },
+      "pdfs": []
+    },
+    "account-management": {
+      "title": "Account Management",
+      "roadmaps": [
+        "bba-business-development"
+      ],
+      "books": [
+        {
+          "title": "The Challenger Sale",
+          "author": "Dixon & Adamson",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=The+Challenger+Sale+Dixon+%26+Adamson"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Account+Management"
+      },
+      "pdfs": []
+    },
+    "accounting-principles": {
+      "title": "Accounting Principles",
+      "roadmaps": [
+        "bcom-accountant"
+      ],
+      "books": [
+        {
+          "title": "Double Entry Book Keeping",
+          "author": "T.S. Grewal",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Double+Entry+Book+Keeping+T.S.+Grewal"
+        },
+        {
+          "title": "Accounting Principles",
+          "author": "Weygandt, Kimmel & Kieso",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Accounting+Principles+Weygandt%2C+Kimmel+%26+Kieso"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Accounting+Principles"
+      },
+      "pdfs": []
+    },
+    "journal-ledger": {
+      "title": "Journal and Ledger",
+      "roadmaps": [
+        "bcom-accountant"
+      ],
+      "books": [
+        {
+          "title": "Double Entry Book Keeping",
+          "author": "T.S. Grewal",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Double+Entry+Book+Keeping+T.S.+Grewal"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Journal+and+Ledger"
+      },
+      "pdfs": []
+    },
+    "trial-balance": {
+      "title": "Trial Balance",
+      "roadmaps": [
+        "bcom-accountant"
+      ],
+      "books": [
+        {
+          "title": "Double Entry Book Keeping",
+          "author": "T.S. Grewal",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Double+Entry+Book+Keeping+T.S.+Grewal"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Trial+Balance"
+      },
+      "pdfs": []
+    },
+    "financial-statements": {
+      "title": "Financial Statements",
+      "roadmaps": [
+        "bcom-accountant"
+      ],
+      "books": [
+        {
+          "title": "How to Read a Financial Report",
+          "author": "John A. Tracy",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=How+to+Read+a+Financial+Report+John+A.+Tracy"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Financial+Statements"
+      },
+      "pdfs": []
+    },
+    "cost-accounting": {
+      "title": "Cost Accounting",
+      "roadmaps": [
+        "bcom-accountant"
+      ],
+      "books": [
+        {
+          "title": "Cost Accounting: A Managerial Emphasis",
+          "author": "Horngren et al.",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Cost+Accounting%3A+A+Managerial+Emphasis+Horngren+et+al."
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Cost+Accounting"
+      },
+      "pdfs": []
+    },
+    "taxation-gst": {
+      "title": "Taxation and GST",
+      "roadmaps": [
+        "bcom-accountant"
+      ],
+      "books": [
+        {
+          "title": "Students' Guide to Income Tax including GST",
+          "author": "Singhania & Singhania",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Students%27+Guide+to+Income+Tax+including+GST+Singhania+%26+Singhania"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Taxation+and+GST"
+      },
+      "pdfs": []
+    },
+    "tally-erp": {
+      "title": "Tally / ERP Accounting",
+      "roadmaps": [
+        "bcom-accountant"
+      ],
+      "books": [
+        {
+          "title": "Tally / ERP Accounting official documentation",
+          "author": "Vendor",
+          "access": "FREE_ONLINE",
+          "url": "https://help.tallysolutions.com/"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Tally+%2F+ERP+Accounting"
+      },
+      "pdfs": []
+    },
+    "excel-accounting": {
+      "title": "Excel for Accounting",
+      "roadmaps": [
+        "bcom-accountant"
+      ],
+      "books": [
+        {
+          "title": "Microsoft Excel Data Analysis and Business Modeling",
+          "author": "Wayne L. Winston",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Microsoft+Excel+Data+Analysis+and+Business+Modeling+Wayne+L.+Winston"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Excel+for+Accounting"
+      },
+      "pdfs": []
+    },
+    "audit-basics": {
+      "title": "Audit Fundamentals",
+      "roadmaps": [
+        "bcom-accountant"
+      ],
+      "books": [
+        {
+          "title": "Auditing and Assurance Services",
+          "author": "Arens, Elder & Beasley",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Auditing+and+Assurance+Services+Arens%2C+Elder+%26+Beasley"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Audit+Fundamentals"
+      },
+      "pdfs": []
+    },
+    "statistics-foundations": {
+      "title": "Statistics Foundations",
+      "roadmaps": [
+        "bsc-data-analyst"
+      ],
+      "books": [
+        {
+          "title": "OpenIntro Statistics",
+          "author": "Diez, Çetinkaya-Rundel & Barr",
+          "access": "FREE_ONLINE",
+          "url": "https://www.openintro.org/book/os/"
+        },
+        {
+          "title": "Statistics",
+          "author": "Freedman, Pisani & Purves",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Statistics+Freedman%2C+Pisani+%26+Purves"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Statistics+Foundations"
+      },
+      "pdfs": []
+    },
+    "excel-data": {
+      "title": "Excel for Data Analysis",
+      "roadmaps": [
+        "bsc-data-analyst"
+      ],
+      "books": [
+        {
+          "title": "Microsoft Excel Data Analysis and Business Modeling",
+          "author": "Wayne L. Winston",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Microsoft+Excel+Data+Analysis+and+Business+Modeling+Wayne+L.+Winston"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Excel+for+Data+Analysis"
+      },
+      "pdfs": []
+    },
+    "sql-data": {
+      "title": "SQL for Analysis",
+      "roadmaps": [
+        "bsc-data-analyst"
+      ],
+      "books": [
+        {
+          "title": "Learning SQL",
+          "author": "Alan Beaulieu",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Learning+SQL+Alan+Beaulieu"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+SQL+for+Analysis"
+      },
+      "pdfs": []
+    },
+    "python-data": {
+      "title": "Python for Data Analysis",
+      "roadmaps": [
+        "bsc-data-analyst"
+      ],
+      "books": [
+        {
+          "title": "Python for Data Analysis",
+          "author": "Wes McKinney",
+          "access": "FREE_ONLINE",
+          "url": "https://wesmckinney.com/book/"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Python+for+Data+Analysis"
+      },
+      "pdfs": []
+    },
+    "pandas-eda": {
+      "title": "Pandas and EDA",
+      "roadmaps": [
+        "bsc-data-analyst"
+      ],
+      "books": [
+        {
+          "title": "Python for Data Analysis",
+          "author": "Wes McKinney",
+          "access": "FREE_ONLINE",
+          "url": "https://wesmckinney.com/book/"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Pandas+and+EDA"
+      },
+      "pdfs": []
+    },
+    "powerbi-data": {
+      "title": "Power BI",
+      "roadmaps": [
+        "bsc-data-analyst"
+      ],
+      "books": [
+        {
+          "title": "The Definitive Guide to DAX",
+          "author": "Russo & Ferrari",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=The+Definitive+Guide+to+DAX+Russo+%26+Ferrari"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Power+BI"
+      },
+      "pdfs": []
+    },
+    "data-storytelling": {
+      "title": "Data Storytelling",
+      "roadmaps": [
+        "bsc-data-analyst"
+      ],
+      "books": [
+        {
+          "title": "Storytelling with Data",
+          "author": "Cole Nussbaumer Knaflic",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Storytelling+with+Data+Cole+Nussbaumer+Knaflic"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Data+Storytelling"
+      },
+      "pdfs": []
+    },
+    "forecasting": {
+      "title": "Forecasting Basics",
+      "roadmaps": [
+        "bsc-data-analyst"
+      ],
+      "books": [
+        {
+          "title": "Forecasting: Principles and Practice",
+          "author": "Hyndman & Athanasopoulos",
+          "access": "FREE_ONLINE",
+          "url": "https://otexts.com/fpp3/"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Forecasting+Basics"
+      },
+      "pdfs": []
+    },
+    "communication-arts": {
+      "title": "Communication Fundamentals",
+      "roadmaps": [
+        "arts-digital-content"
+      ],
+      "books": [
+        {
+          "title": "On Writing Well",
+          "author": "William Zinsser",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=On+Writing+Well+William+Zinsser"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Communication+Fundamentals"
+      },
+      "pdfs": []
+    },
+    "research-methods": {
+      "title": "Research Methods",
+      "roadmaps": [
+        "arts-digital-content"
+      ],
+      "books": [
+        {
+          "title": "Research Methodology",
+          "author": "C.R. Kothari",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Research+Methodology+C.R.+Kothari"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Research+Methods"
+      },
+      "pdfs": []
+    },
+    "content-writing": {
+      "title": "Content Writing",
+      "roadmaps": [
+        "arts-digital-content"
+      ],
+      "books": [
+        {
+          "title": "Everybody Writes",
+          "author": "Ann Handley",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Everybody+Writes+Ann+Handley"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Content+Writing"
+      },
+      "pdfs": []
+    },
+    "visual-storytelling": {
+      "title": "Visual Storytelling",
+      "roadmaps": [
+        "arts-digital-content"
+      ],
+      "books": [
+        {
+          "title": "The Power of Visual Storytelling",
+          "author": "Walter & Gioglio",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=The+Power+of+Visual+Storytelling+Walter+%26+Gioglio"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Visual+Storytelling"
+      },
+      "pdfs": []
+    },
+    "social-media": {
+      "title": "Social Media Strategy",
+      "roadmaps": [
+        "arts-digital-content"
+      ],
+      "books": [
+        {
+          "title": "Jab, Jab, Jab, Right Hook",
+          "author": "Gary Vaynerchuk",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Jab%2C+Jab%2C+Jab%2C+Right+Hook+Gary+Vaynerchuk"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Social+Media+Strategy"
+      },
+      "pdfs": []
+    },
+    "seo-content": {
+      "title": "SEO for Content",
+      "roadmaps": [
+        "arts-digital-content"
+      ],
+      "books": [
+        {
+          "title": "The Art of SEO",
+          "author": "Enge, Spencer & Stricchiola",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=The+Art+of+SEO+Enge%2C+Spencer+%26+Stricchiola"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+SEO+for+Content"
+      },
+      "pdfs": []
+    },
+    "content-analytics": {
+      "title": "Content Analytics",
+      "roadmaps": [
+        "arts-digital-content"
+      ],
+      "books": [
+        {
+          "title": "Web Analytics 2.0",
+          "author": "Avinash Kaushik",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Web+Analytics+2.0+Avinash+Kaushik"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Content+Analytics"
+      },
+      "pdfs": []
+    },
+    "portfolio-content": {
+      "title": "Digital Portfolio Development",
+      "roadmaps": [
+        "arts-digital-content"
+      ],
+      "books": [
+        {
+          "title": "Show Your Work!",
+          "author": "Austin Kleon",
+          "access": "LINK_ONLY",
+          "url": "https://www.amazon.in/s?k=Show+Your+Work%21+Austin+Kleon"
+        }
+      ],
+      "notes": {
+        "status": "TO_GENERATE",
+        "sections": [
+          "Overview & why it matters",
+          "Core concepts",
+          "Worked examples",
+          "Common mistakes",
+          "Interview questions",
+          "Practice set"
+        ]
+      },
+      "videos": {
+        "status": "TO_GENERATE",
+        "curationSearch": "https://www.youtube.com/results?search_query=NPTEL+Digital+Portfolio+Development"
+      },
+      "pdfs": []
+    }
+  }
+}

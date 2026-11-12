@@ -19,37 +19,54 @@ import com.launch.interviewservice.dto.response.InterviewSessionResponse;
 import com.launch.interviewservice.service.InterviewSessionService;
 
 import jakarta.validation.Valid;
-import lombok.RequiredArgsConstructor;
 
 @RestController
 @RequestMapping("/api/interview")
-@RequiredArgsConstructor
 public class InterviewSessionController {
-	private final InterviewSessionService service;
 
-	@PostMapping
-	ResponseEntity<InterviewSessionResponse> create(@Valid @RequestBody InterviewSessionRequest r) {
-		return ResponseEntity.status(201).body(service.create(r));
-	}
+    private final InterviewSessionService service;
 
-	@GetMapping("/{id}")
-	InterviewSessionResponse get(@PathVariable Long id) {
-		return service.get(id);
-	}
+    public InterviewSessionController(
+            InterviewSessionService service) {
 
-	@GetMapping
-	List<InterviewSessionResponse> list() {
-		return service.list();
-	}
+        this.service = service;
+    }
 
-	@PutMapping("/{id}")
-	InterviewSessionResponse update(@PathVariable Long id, @Valid @RequestBody InterviewSessionRequest r) {
-		return service.update(id, r);
-	}
+    @PostMapping
+    public ResponseEntity<InterviewSessionResponse> create(
+            @Valid @RequestBody InterviewSessionRequest request) {
 
-	@DeleteMapping("/{id}")
-	@ResponseStatus(HttpStatus.NO_CONTENT)
-	void delete(@PathVariable Long id) {
-		service.delete(id);
-	}
+        return ResponseEntity
+                .status(HttpStatus.CREATED)
+                .body(service.create(request));
+    }
+
+    @GetMapping("/{id}")
+    public InterviewSessionResponse get(
+            @PathVariable Long id) {
+
+        return service.get(id);
+    }
+
+    @GetMapping
+    public List<InterviewSessionResponse> list() {
+
+        return service.list();
+    }
+
+    @PutMapping("/{id}")
+    public InterviewSessionResponse update(
+            @PathVariable Long id,
+            @Valid @RequestBody InterviewSessionRequest request) {
+
+        return service.update(id, request);
+    }
+
+    @DeleteMapping("/{id}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void delete(
+            @PathVariable Long id) {
+
+        service.delete(id);
+    }
 }

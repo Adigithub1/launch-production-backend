@@ -34,7 +34,6 @@ public class LearningSyncService {
     public LearningPathResponse sync(Long studentId, String roadmapKey) {
         String key = normalizeRoadmapKey(roadmapKey);
         RoadmapGraph graph = requireGraph(studentId, key);
-
         int sequence = 1;
         Set<String> seen = new HashSet<>();
 
@@ -68,21 +67,17 @@ public class LearningSyncService {
                 if (!validKey(node.nodeKey()) || !seen.add(node.nodeKey())) {
                     continue;
                 }
-
                 CurriculumCatalog.Course course = catalog.enrich(
                         key,
                         node.nodeKey(),
                         node.title(),
                         node.phaseTitle());
-
                 if (course == null) {
                     continue;
                 }
-
                 upsert(studentId, key, graph, course, sequence++, "ROADMAP");
             }
         }
-
         return response(studentId, key, graph);
     }
 
@@ -103,34 +98,26 @@ public class LearningSyncService {
             String roadmapKey,
             String nodeKey,
             ProgressRequest request) {
-
         String key = normalizeRoadmapKey(roadmapKey);
-
         if (!validKey(nodeKey)) {
             throw new IllegalArgumentException("nodeKey is required");
         }
         if (request == null) {
             throw new IllegalArgumentException("Progress request is required");
         }
-
         RoadmapGraph graph = requireGraph(studentId, key);
-
         LearningCourse course = repo
                 .findByStudentIdAndRoadmapKeyAndNodeKey(studentId, key, nodeKey)
                 .orElseThrow(() -> new IllegalArgumentException(
                         "Learning course not found for studentId=" + studentId
                                 + ", roadmapKey=" + key
                                 + ", nodeKey=" + nodeKey));
-
         int nextProgress = Math.max(
                 0,
                 Math.min(100, request.progress() == null ? 0 : request.progress()));
-
         course.setProgress(nextProgress);
-
         boolean completed = nextProgress >= 100
                 && Boolean.TRUE.equals(request.quizPassed());
-
         if (completed) {
             course.setStatus("COMPLETED");
         } else if (nextProgress > 0) {
@@ -138,14 +125,11 @@ public class LearningSyncService {
         } else {
             course.setStatus("NOT_STARTED");
         }
-
         repo.save(course);
-
         if ("COMPLETED".equals(course.getStatus())
                 && "ROADMAP".equals(course.getSourceType())) {
             roadmap.done(studentId, key, nodeKey);
         }
-
         RoadmapGraph updatedGraph = requireGraph(studentId, key);
         return response(studentId, key, updatedGraph);
     }
@@ -154,11 +138,9 @@ public class LearningSyncService {
         if (node == null) {
             return false;
         }
-
         String nodeType = node.nodeType() == null
                 ? ""
                 : node.nodeType().trim().toUpperCase();
-
         /*
          * Do not require Boolean.TRUE.equals(node.clickable()).
          * The roadmap graph response used by LAUNCH does not currently provide
@@ -176,18 +158,15 @@ public class LearningSyncService {
             CurriculumCatalog.Course seed,
             int sequence,
             String sourceType) {
-
         if (seed == null || !validKey(seed.nodeKey())) {
             throw new IllegalArgumentException("Course seed/nodeKey is required");
         }
-
         LearningCourse course = repo
                 .findByStudentIdAndRoadmapKeyAndNodeKey(
                         studentId,
                         roadmapKey,
                         seed.nodeKey())
                 .orElseGet(LearningCourse::new);
-
         course.setStudentId(studentId);
         course.setStudentRoadmapId(graph.studentRoadmapId());
         course.setRoadmapKey(roadmapKey);
@@ -198,14 +177,12 @@ public class LearningSyncService {
         course.setDurationMinutes(seed.durationMinutes());
         course.setSequenceNumber(sequence);
         course.setSourceType(sourceType);
-
         if (course.getProgress() == null) {
             course.setProgress(0);
         }
         if (course.getStatus() == null || course.getStatus().isBlank()) {
             course.setStatus("NOT_STARTED");
         }
-
         repo.saveAndFlush(course);
     }
 
@@ -213,7 +190,6 @@ public class LearningSyncService {
             Long studentId,
             String roadmapKey,
             RoadmapGraph graph) {
-
         List<CourseResponse> courses = repo
                 .findByStudentIdAndRoadmapKeyOrderBySequenceNumberAsc(
                         studentId,
@@ -231,7 +207,6 @@ public class LearningSyncService {
                         course.getStatus(),
                         course.getSourceType()))
                 .toList();
-
         int averageProgress = courses.isEmpty()
                 ? 0
                 : (int) Math.round(
@@ -241,7 +216,6 @@ public class LearningSyncService {
                                         : course.progress())
                                 .average()
                                 .orElse(0));
-
         return new LearningPathResponse(
                 studentId,
                 graph.studentRoadmapId(),

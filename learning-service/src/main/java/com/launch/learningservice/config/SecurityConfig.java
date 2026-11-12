@@ -2,6 +2,7 @@ package com.launch.learningservice.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.http.HttpMethod;
 import org.springframework.security.config.Customizer;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.web.SecurityFilterChain;
@@ -9,26 +10,25 @@ import org.springframework.security.web.SecurityFilterChain;
 @Configuration
 public class SecurityConfig {
 
-    @Bean
-    public SecurityFilterChain securityFilterChain(HttpSecurity http)
-            throws Exception {
+	@Bean
+	public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
 
-        http
-            .cors(Customizer.withDefaults())
-            .csrf(csrf -> csrf.disable())
+		http.cors(Customizer.withDefaults())
 
-            .authorizeHttpRequests(auth -> auth
-                .requestMatchers("/api/learning/**").permitAll()
-                .requestMatchers(
-                        "/actuator/health",
-                        "/actuator/info"
-                ).permitAll()
-                .anyRequest().permitAll()
-            )
+				.csrf(csrf -> csrf.disable())
 
-            .formLogin(form -> form.disable())
-            .httpBasic(basic -> basic.disable());
+				.authorizeHttpRequests(auth -> auth.requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
 
-        return http.build();
-    }
+						.requestMatchers("/api/learning/**", "/actuator/health", "/actuator/info").permitAll()
+
+						.anyRequest().permitAll())
+
+				.formLogin(form -> form.disable())
+
+				.httpBasic(basic -> basic.disable())
+
+				.logout(logout -> logout.disable());
+
+		return http.build();
+	}
 }

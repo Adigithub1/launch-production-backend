@@ -7,42 +7,80 @@ import org.springframework.transaction.annotation.Transactional;
 
 import com.launch.notificationservice.dto.request.NotificationRequest;
 import com.launch.notificationservice.dto.response.NotificationResponse;
+import com.launch.notificationservice.entity.Notification;
 import com.launch.notificationservice.exception.ResourceNotFoundException;
 import com.launch.notificationservice.mapper.NotificationMapper;
 import com.launch.notificationservice.repository.NotificationRepository;
 import com.launch.notificationservice.service.NotificationService;
 
-import lombok.RequiredArgsConstructor;
-
 @Service
-@RequiredArgsConstructor
 @Transactional
 public class NotificationServiceImpl implements NotificationService {
-	private final NotificationRepository repo;
-	private final NotificationMapper mapper;
 
-	public NotificationResponse create(NotificationRequest r) {
-		return mapper.toResponse(repo.save(mapper.toEntity(r)));
-	}
+    private final NotificationRepository repo;
+    private final NotificationMapper mapper;
 
-	@Transactional(readOnly = true)
-	public NotificationResponse get(Long id) {
-		return mapper.toResponse(
-				repo.findById(id).orElseThrow(() -> new ResourceNotFoundException("Notification not found")));
-	}
+    public NotificationServiceImpl(
+            NotificationRepository repo,
+            NotificationMapper mapper) {
+        this.repo = repo;
+        this.mapper = mapper;
+    }
 
-	@Transactional(readOnly = true)
-	public List<NotificationResponse> list() {
-		return repo.findAll().stream().map(mapper::toResponse).toList();
-	}
+    @Override
+    public NotificationResponse create(NotificationRequest r) {
+        return mapper.toResponse(
+                repo.save(mapper.toEntity(r))
+        );
+    }
 
-	public NotificationResponse update(Long id, NotificationRequest r) {
-		var e = repo.findById(id).orElseThrow(() -> new ResourceNotFoundException("Notification not found"));
-		mapper.update(e, r);
-		return mapper.toResponse(repo.save(e));
-	}
+    @Override
+    @Transactional(readOnly = true)
+    public NotificationResponse get(Long id) {
+        return mapper.toResponse(
+                repo.findById(id)
+                        .orElseThrow(() ->
+                                new ResourceNotFoundException(
+                                        "Notification not found with id: " + id
+                                )
+                        )
+        );
+    }
 
-	public void delete(Long id) {
-		repo.deleteById(id);
-	}
+    @Override
+    @Transactional(readOnly = true)
+    public List<NotificationResponse> list() {
+        return repo.findAll()
+                .stream()
+                .map(mapper::toResponse)
+                .toList();
+    }
+
+    @Override
+    public NotificationResponse update(
+            Long id,
+            NotificationRequest r) {
+
+        Notification e = repo.findById(id)
+                .orElseThrow(() ->
+                        new ResourceNotFoundException(
+                                "Notification not found with id: " + id
+                        )
+                );
+
+        mapper.update(e, r);
+
+        return mapper.toResponse(repo.save(e));
+    }
+
+    @Override
+    public void delete(Long id) {
+        if (!repo.existsById(id)) {
+            throw new ResourceNotFoundException(
+                    "Notification not found with id: " + id
+            );
+        }
+
+        repo.deleteById(id);
+    }
 }

@@ -1,46 +1,44 @@
 server:
-  port: ${PORT:8081}
+  port: 8081
 
 spring:
   application:
     name: auth-service
 
   datasource:
-    url: ${DB_URL}
-    username: ${DB_USERNAME}
-    password: ${DB_PASSWORD}
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: SamRad26@@$$
     driver-class-name: org.postgresql.Driver
 
   jpa:
     hibernate:
       ddl-auto: update
-    show-sql: false
+    show-sql: true
     properties:
       hibernate:
-        format_sql: false
+        format_sql: true
 
   flyway:
     enabled: false
 
-#  mail:
-#    host: smtp.gmail.com
-#    port: 587
-#    username: ${MAIL_USERNAME}
-#    password: ${MAIL_PASSWORD}
-#    properties:
-#      mail:
-#        smtp:
-#          auth: true
-#          starttls:
-#            enable: true
-#          connectiontimeout: 5000
-#          timeout: 5000
-#          writetimeout: 5000
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: adityakakde11@gmail.com
+    password: vrvj ukph xyml bvyu
 
-resend:
-  api-key: ${RESEND_API_KEY}
-  from-email: ${RESEND_FROM_EMAIL:onboarding@resend.dev}
+    properties:
+      mail:
+        smtp:
+          auth: true
 
+          starttls:
+            enable: true
+
+          connectiontimeout: 5000
+          timeout: 5000
+          writetimeout: 5000
 
 eureka:
   client:
@@ -56,7 +54,7 @@ management:
 
 launch:
   jwt:
-    secret: ${JWT_SECRET}
+    secret: bGF1bmNoLXN1cGVyLXNlY3VyZS1qd3Qta2V5LTIwMjYtMTIzNDU2Nzg5
     expiration-seconds: 3600
 
-  frontend-origin: ${FRONTEND_ORIGIN:https://launch-kbia1ye8n-adigithub1.vercel.app}
+  frontend-origin: http://localhost:5173

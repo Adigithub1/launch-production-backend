@@ -1,143 +1,140 @@
 package com.launch.projectservice.dto.response;
 
-import lombok.Builder;
-
-@Builder
 public class ProjectResponse {
-	private Long id;
-	private Long studentId;
-	private Long studentRoadmapId;
-	private String roadmapKey;
-	private String nodeKey;
-	private String targetRole;
-	private String title;
-	private String stream;
-	private String level;
-	private String instructions;
-	private String rubric;
-	private String status;
-	private String sourceType;
-	private Integer sequenceNumber;
-	private Integer progress;
 
-	public Long getId() {
-		return id;
-	}
+    private Long id;
+    private Long studentId;
+    private Long studentRoadmapId;
+    private String roadmapKey;
+    private String nodeKey;
+    private String targetRole;
+    private String title;
+    private String stream;
+    private String level;
+    private String instructions;
+    private String rubric;
+    private String status;
+    private String sourceType;
+    private Integer sequenceNumber;
+    private Integer progress;
 
-	public void setId(Long id) {
-		this.id = id;
-	}
+    public Long getId() {
+        return id;
+    }
 
-	public Long getStudentId() {
-		return studentId;
-	}
+    public void setId(Long id) {
+        this.id = id;
+    }
 
-	public void setStudentId(Long studentId) {
-		this.studentId = studentId;
-	}
+    public Long getStudentId() {
+        return studentId;
+    }
 
-	public Long getStudentRoadmapId() {
-		return studentRoadmapId;
-	}
+    public void setStudentId(Long studentId) {
+        this.studentId = studentId;
+    }
 
-	public void setStudentRoadmapId(Long studentRoadmapId) {
-		this.studentRoadmapId = studentRoadmapId;
-	}
+    public Long getStudentRoadmapId() {
+        return studentRoadmapId;
+    }
 
-	public String getRoadmapKey() {
-		return roadmapKey;
-	}
+    public void setStudentRoadmapId(Long studentRoadmapId) {
+        this.studentRoadmapId = studentRoadmapId;
+    }
 
-	public void setRoadmapKey(String roadmapKey) {
-		this.roadmapKey = roadmapKey;
-	}
+    public String getRoadmapKey() {
+        return roadmapKey;
+    }
 
-	public String getNodeKey() {
-		return nodeKey;
-	}
+    public void setRoadmapKey(String roadmapKey) {
+        this.roadmapKey = roadmapKey;
+    }
 
-	public void setNodeKey(String nodeKey) {
-		this.nodeKey = nodeKey;
-	}
+    public String getNodeKey() {
+        return nodeKey;
+    }
 
-	public String getTargetRole() {
-		return targetRole;
-	}
+    public void setNodeKey(String nodeKey) {
+        this.nodeKey = nodeKey;
+    }
 
-	public void setTargetRole(String targetRole) {
-		this.targetRole = targetRole;
-	}
+    public String getTargetRole() {
+        return targetRole;
+    }
 
-	public String getTitle() {
-		return title;
-	}
+    public void setTargetRole(String targetRole) {
+        this.targetRole = targetRole;
+    }
 
-	public void setTitle(String title) {
-		this.title = title;
-	}
+    public String getTitle() {
+        return title;
+    }
 
-	public String getStream() {
-		return stream;
-	}
+    public void setTitle(String title) {
+        this.title = title;
+    }
 
-	public void setStream(String stream) {
-		this.stream = stream;
-	}
+    public String getStream() {
+        return stream;
+    }
 
-	public String getLevel() {
-		return level;
-	}
+    public void setStream(String stream) {
+        this.stream = stream;
+    }
 
-	public void setLevel(String level) {
-		this.level = level;
-	}
+    public String getLevel() {
+        return level;
+    }
 
-	public String getInstructions() {
-		return instructions;
-	}
+    public void setLevel(String level) {
+        this.level = level;
+    }
 
-	public void setInstructions(String instructions) {
-		this.instructions = instructions;
-	}
+    public String getInstructions() {
+        return instructions;
+    }
 
-	public String getRubric() {
-		return rubric;
-	}
+    public void setInstructions(String instructions) {
+        this.instructions = instructions;
+    }
 
-	public void setRubric(String rubric) {
-		this.rubric = rubric;
-	}
+    public String getRubric() {
+        return rubric;
+    }
 
-	public String getStatus() {
-		return status;
-	}
+    public void setRubric(String rubric) {
+        this.rubric = rubric;
+    }
 
-	public void setStatus(String status) {
-		this.status = status;
-	}
+    public String getStatus() {
+        return status;
+    }
 
-	public String getSourceType() {
-		return sourceType;
-	}
+    public void setStatus(String status) {
+        this.status = status;
+    }
 
-	public void setSourceType(String sourceType) {
-		this.sourceType = sourceType;
-	}
+    public String getSourceType() {
+        return sourceType;
+    }
 
-	public Integer getSequenceNumber() {
-		return sequenceNumber;
-	}
+    public void setSourceType(String sourceType) {
+        this.sourceType = sourceType;
+    }
 
-	public void setSequenceNumber(Integer sequenceNumber) {
-		this.sequenceNumber = sequenceNumber;
-	}
+    public Integer getSequenceNumber() {
+        return sequenceNumber;
+    }
 
-	public Integer getProgress() {
-		return progress;
-	}
+    public void setSequenceNumber(Integer sequenceNumber) {
+        this.sequenceNumber = sequenceNumber;
+    }
 
-	public void setProgress(Integer progress) {
-		this.progress = progress;
-	}
+    public Integer getProgress() {
+        return progress;
+    }
 
+    public void setProgress(Integer progress) {
+        this.progress = progress;
+    }
 }

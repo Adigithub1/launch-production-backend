@@ -19,37 +19,47 @@ import com.launch.notificationservice.dto.response.NotificationResponse;
 import com.launch.notificationservice.service.NotificationService;
 
 import jakarta.validation.Valid;
-import lombok.RequiredArgsConstructor;
 
 @RestController
 @RequestMapping("/api/notification")
-@RequiredArgsConstructor
 public class NotificationController {
-	private final NotificationService service;
 
-	@PostMapping
-	ResponseEntity<NotificationResponse> create(@Valid @RequestBody NotificationRequest r) {
-		return ResponseEntity.status(201).body(service.create(r));
-	}
+    private final NotificationService service;
 
-	@GetMapping("/{id}")
-	NotificationResponse get(@PathVariable Long id) {
-		return service.get(id);
-	}
+    public NotificationController(NotificationService service) {
+        this.service = service;
+    }
 
-	@GetMapping
-	List<NotificationResponse> list() {
-		return service.list();
-	}
+    @PostMapping
+    public ResponseEntity<NotificationResponse> create(
+            @Valid @RequestBody NotificationRequest r) {
 
-	@PutMapping("/{id}")
-	NotificationResponse update(@PathVariable Long id, @Valid @RequestBody NotificationRequest r) {
-		return service.update(id, r);
-	}
+        return ResponseEntity
+                .status(HttpStatus.CREATED)
+                .body(service.create(r));
+    }
 
-	@DeleteMapping("/{id}")
-	@ResponseStatus(HttpStatus.NO_CONTENT)
-	void delete(@PathVariable Long id) {
-		service.delete(id);
-	}
+    @GetMapping("/{id}")
+    public NotificationResponse get(@PathVariable Long id) {
+        return service.get(id);
+    }
+
+    @GetMapping
+    public List<NotificationResponse> list() {
+        return service.list();
+    }
+
+    @PutMapping("/{id}")
+    public NotificationResponse update(
+            @PathVariable Long id,
+            @Valid @RequestBody NotificationRequest r) {
+
+        return service.update(id, r);
+    }
+
+    @DeleteMapping("/{id}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void delete(@PathVariable Long id) {
+        service.delete(id);
+    }
 }

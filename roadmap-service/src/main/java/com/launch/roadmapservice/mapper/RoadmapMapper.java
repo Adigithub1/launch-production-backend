@@ -26,6 +26,7 @@ public class RoadmapMapper {
 		roadmap.setStudentId(request.getStudentId());
 		roadmap.setVersion(request.getVersion());
 		roadmap.setTargetRole(request.getTargetRole());
+		roadmap.setStack(request.getStack());
 		roadmap.setLabel(request.getLabel());
 		roadmap.setStatus(request.getStatus());
 
@@ -45,6 +46,7 @@ public class RoadmapMapper {
 		roadmap.setStudentId(request.getStudentId());
 		roadmap.setVersion(request.getVersion());
 		roadmap.setTargetRole(request.getTargetRole());
+		roadmap.setStack(request.getStack());
 		roadmap.setLabel(request.getLabel());
 		roadmap.setStatus(request.getStatus());
 	}
@@ -127,7 +129,8 @@ public class RoadmapMapper {
 		response.setTargetRole(roadmap.getTargetRole());
 
 		response.setLabel(roadmap.getLabel());
-
+		response.setStack(roadmap.getStack());
+		
 		response.setStatus(roadmap.getStatus());
 
 		response.setReadiness(overallProgress);

@@ -29,6 +29,8 @@ public class Roadmap {
 	private String targetRole;
 	@Column(nullable = false)
 	private String label;
+	@Column(name = "technology_stack", length = 30)
+	private String stack;
 	@Column(nullable = false)
 	private String status;
 
@@ -79,11 +81,22 @@ public class Roadmap {
 	public void setStatus(String status) {
 		this.status = status;
 	}
+	
+
+	public String getStack() {
+		return stack;
+	}
+
+	public void setStack(String stack) {
+		this.stack = stack;
+	}
 
 	@Override
 	public String toString() {
 		return "Roadmap [id=" + id + ", studentId=" + studentId + ", version=" + version + ", targetRole=" + targetRole
-				+ ", label=" + label + ", status=" + status + "]";
+				+ ", label=" + label + ", stack=" + stack + ", status=" + status + "]";
 	}
+
+	
 
 }

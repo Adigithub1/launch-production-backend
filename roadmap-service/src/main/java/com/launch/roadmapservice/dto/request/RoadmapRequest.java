@@ -11,6 +11,8 @@ public class RoadmapRequest {
 	@NotBlank
 	private String targetRole;
 	@NotBlank
+	private String stack;
+	@NotBlank
 	private String label;
 	@NotBlank
 	private String status;
@@ -55,10 +57,18 @@ public class RoadmapRequest {
 		this.status = status;
 	}
 
+	public String getStack() {
+	    return stack;
+	}
+
+	public void setStack(String stack) {
+	    this.stack = stack;
+	}
+
 	@Override
 	public String toString() {
 		return "RoadmapRequest [studentId=" + studentId + ", version=" + version + ", targetRole=" + targetRole
-				+ ", label=" + label + ", status=" + status + "]";
+				+ ", stack=" + stack + ", label=" + label + ", status=" + status + "]";
 	}
-
+	
 }

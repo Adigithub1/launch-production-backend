@@ -24,35 +24,35 @@ import jakarta.validation.Valid;
 @RequestMapping("/api/learning")
 public class CourseController {
 
-    private final CourseService service;
+	private final CourseService service;
 
-    public CourseController(CourseService service) {
-        this.service = service;
-    }
+	public CourseController(CourseService service) {
+		this.service = service;
+	}
 
-    @PostMapping
-    public ResponseEntity<CourseResponse> create(@Valid @RequestBody CourseRequest request) {
-        return ResponseEntity.status(HttpStatus.CREATED).body(service.create(request));
-    }
+	@PostMapping
+	public ResponseEntity<CourseResponse> create(@Valid @RequestBody CourseRequest request) {
+		return ResponseEntity.status(HttpStatus.CREATED).body(service.create(request));
+	}
 
-    @GetMapping("/{id}")
-    public CourseResponse get(@PathVariable Long id) {
-        return service.get(id);
-    }
+	@GetMapping("/{id}")
+	public CourseResponse get(@PathVariable Long id) {
+		return service.get(id);
+	}
 
-    @GetMapping
-    public List<CourseResponse> list() {
-        return service.list();
-    }
+	@GetMapping
+	public List<CourseResponse> list() {
+		return service.list();
+	}
 
-    @PutMapping("/{id}")
-    public CourseResponse update(@PathVariable Long id, @Valid @RequestBody CourseRequest request) {
-        return service.update(id, request);
-    }
+	@PutMapping("/{id}")
+	public CourseResponse update(@PathVariable Long id, @Valid @RequestBody CourseRequest request) {
+		return service.update(id, request);
+	}
 
-    @DeleteMapping("/{id}")
-    @ResponseStatus(HttpStatus.NO_CONTENT)
-    public void delete(@PathVariable Long id) {
-        service.delete(id);
-    }
+	@DeleteMapping("/{id}")
+	@ResponseStatus(HttpStatus.NO_CONTENT)
+	public void delete(@PathVariable Long id) {
+		service.delete(id);
+	}
 }

@@ -2,7 +2,16 @@ package com.launch.learningservice.dto;
 
 import java.util.List;
 
+/**
+ * Replaces the existing LearningDtos.java. Unchanged: RoadmapGraph,
+ * RoadmapNode, RoadmapEdge, CourseResponse, LearningPathResponse,
+ * ProgressRequest, AiRequest. Changed: TopicResponse (books, studentNotes),
+ * VideoResponse (+transcriptIndexed), AiResponse (+sources). New: BookResponse,
+ * SourceRef, ChatTurn, AiStreamRequest, NoteRequest, NoteResponse,
+ * ResourceImportRequest, ImportResult, ResourceAdminView.
+ */
 public final class LearningDtos {
+
 	private LearningDtos() {
 	}
 
@@ -27,11 +36,23 @@ public final class LearningDtos {
 	}
 
 	public record TopicResponse(String nodeKey, String title, String overview, List<String> learningOutcomes,
-			String contentMarkdown, List<VideoResponse> videos) {
+			String contentMarkdown, List<VideoResponse> videos, List<BookResponse> books, String studentNotes) {
 	}
 
+	/**
+	 * transcriptIndexed = the AI tutor can answer from this video (and cite
+	 * timestamps).
+	 */
 	public record VideoResponse(Long id, String title, String provider, String sourceType, String url,
-			Integer durationMinutes) {
+			Integer durationMinutes, Boolean transcriptIndexed) {
+	}
+
+	/**
+	 * hosted = PDF stored by LAUNCH (url is a relative /api path); indexed = the AI
+	 * tutor can answer from it.
+	 */
+	public record BookResponse(Long id, String title, String provider, String type, String url, Boolean hosted,
+			Boolean indexed) {
 	}
 
 	public record ProgressRequest(Integer progress, Boolean quizPassed) {
@@ -40,6 +61,39 @@ public final class LearningDtos {
 	public record AiRequest(String question) {
 	}
 
-	public record AiResponse(String answer, List<String> followUpQuestions) {
+	/** One cited passage. index matches the [n] markers in the answer. */
+	public record SourceRef(Integer index, Long resourceId, String type, String title, String url, Integer page,
+			Integer startSeconds) {
+	}
+
+	public record AiResponse(String answer, List<String> followUpQuestions, List<SourceRef> sources) {
+	}
+
+	/** role: "user" or "model" ("ai" is accepted as an alias for "model"). */
+	public record ChatTurn(String role, String text) {
+	}
+
+	public record AiStreamRequest(String question, List<ChatTurn> history) {
+	}
+
+	public record NoteRequest(String content) {
+	}
+
+	public record NoteResponse(String content) {
+	}
+
+	/**
+	 * roadmapKey blank or "*" = shared by every roadmap. type:
+	 * VIDEO|BOOK|PDF|ARTICLE|NOTE|OVERVIEW
+	 */
+	public record ResourceImportRequest(String roadmapKey, String nodeKey, String type, String title, String provider,
+			String url, Integer durationMinutes, Integer sortOrder, String content) {
+	}
+
+	public record ImportResult(int created, int updated) {
+	}
+
+	public record ResourceAdminView(Long id, String roadmapKey, String nodeKey, String type, String title,
+			String provider, String url, Integer sortOrder, Boolean approved, Long chunks) {
 	}
 }

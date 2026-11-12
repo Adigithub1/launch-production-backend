@@ -7,19 +7,9 @@ import org.springframework.data.jpa.repository.JpaRepository;
 
 import com.launch.learningservice.entity.LearningCourse;
 
-public interface LearningCourseRepository
-        extends JpaRepository<LearningCourse, Long> {
+public interface LearningCourseRepository extends JpaRepository<LearningCourse, Long> {
 
-    List<LearningCourse>
-            findByStudentIdAndRoadmapKeyOrderBySequenceNumberAsc(
-                    Long studentId,
-                    String roadmapKey
-            );
+	List<LearningCourse> findByStudentIdAndRoadmapKeyOrderBySequenceNumberAsc(Long studentId, String roadmapKey);
 
-    Optional<LearningCourse>
-            findByStudentIdAndRoadmapKeyAndNodeKey(
-                    Long studentId,
-                    String roadmapKey,
-                    String nodeKey
-            );
+	Optional<LearningCourse> findByStudentIdAndRoadmapKeyAndNodeKey(Long studentId, String roadmapKey, String nodeKey);
 }

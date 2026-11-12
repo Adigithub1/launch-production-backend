@@ -41,38 +41,24 @@ public class ProjectMapper {
 
 	public ProjectResponse toResponse(Project project) {
 
-		return ProjectResponse.builder()
+		ProjectResponse response = new ProjectResponse();
 
-				.id(project.getId())
+		response.setId(project.getId());
+		response.setStudentId(project.getStudentId());
+		response.setStudentRoadmapId(project.getStudentRoadmapId());
+		response.setRoadmapKey(project.getRoadmapKey());
+		response.setNodeKey(project.getNodeKey());
+		response.setTargetRole(project.getTargetRole());
+		response.setTitle(project.getTitle());
+		response.setStream(project.getStream());
+		response.setLevel(project.getLevel());
+		response.setInstructions(project.getInstructions());
+		response.setRubric(project.getRubric());
+		response.setStatus(project.getStatus());
+		response.setSourceType(project.getSourceType());
+		response.setSequenceNumber(project.getSequenceNumber());
+		response.setProgress(project.getProgress());
 
-				.studentId(project.getStudentId())
-
-				.studentRoadmapId(project.getStudentRoadmapId())
-
-				.roadmapKey(project.getRoadmapKey())
-
-				.nodeKey(project.getNodeKey())
-
-				.targetRole(project.getTargetRole())
-
-				.title(project.getTitle())
-
-				.stream(project.getStream())
-
-				.level(project.getLevel())
-
-				.instructions(project.getInstructions())
-
-				.rubric(project.getRubric())
-
-				.status(project.getStatus())
-
-				.sourceType(project.getSourceType())
-
-				.sequenceNumber(project.getSequenceNumber())
-
-				.progress(project.getProgress())
-
-				.build();
+		return response;
 	}
 }

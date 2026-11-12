@@ -3,82 +3,71 @@ package com.launch.roadmapservice.dto.request;
 import java.util.ArrayList;
 import java.util.List;
 
-import jakarta.validation.constraints.NotBlank;
-import lombok.Builder;
-
 public class GenerateRoadmapRequest {
-	@NotBlank
-	private String faculty;
-	private String roadmapKey;
-	private String degree;
-	private String branch;
-	private String specialization;
-	@NotBlank
-	private String targetRole;
-	@Builder.Default
-	private List<String> currentSkills = new ArrayList<>();
 
-	public String getFaculty() {
-		return faculty;
-	}
+    private String roadmapKey;
+    private String targetRole;
+    private String stack;
+    private String faculty;
+    private String degree;
+    private String branch;
+    private List<String> currentSkills = new ArrayList<>();
 
-	public void setFaculty(String faculty) {
-		this.faculty = faculty;
-	}
+    public String getRoadmapKey() {
+        return roadmapKey;
+    }
 
-	public String getDegree() {
-		return degree;
-	}
+    public void setRoadmapKey(String roadmapKey) {
+        this.roadmapKey = roadmapKey;
+    }
 
-	public void setDegree(String degree) {
-		this.degree = degree;
-	}
+    public String getTargetRole() {
+        return targetRole;
+    }
 
-	public String getBranch() {
-		return branch;
-	}
+    public void setTargetRole(String targetRole) {
+        this.targetRole = targetRole;
+    }
 
-	public void setBranch(String branch) {
-		this.branch = branch;
-	}
+    public String getStack() {
+        return stack;
+    }
 
-	public String getSpecialization() {
-		return specialization;
-	}
+    public void setStack(String stack) {
+        this.stack = stack;
+    }
 
-	public void setSpecialization(String specialization) {
-		this.specialization = specialization;
-	}
+    public String getFaculty() {
+        return faculty;
+    }
 
-	public String getTargetRole() {
-		return targetRole;
-	}
+    public void setFaculty(String faculty) {
+        this.faculty = faculty;
+    }
 
-	public void setTargetRole(String targetRole) {
-		this.targetRole = targetRole;
-	}
+    public String getDegree() {
+        return degree;
+    }
 
-	public List<String> getCurrentSkills() {
-		return currentSkills;
-	}
+    public void setDegree(String degree) {
+        this.degree = degree;
+    }
 
-	public void setCurrentSkills(List<String> currentSkills) {
-		this.currentSkills = currentSkills;
-	}
+    public String getBranch() {
+        return branch;
+    }
 
-	public String getRoadmapKey() {
-		return roadmapKey;
-	}
+    public void setBranch(String branch) {
+        this.branch = branch;
+    }
 
-	public void setRoadmapKey(String roadmapKey) {
-		this.roadmapKey = roadmapKey;
-	}
+    public List<String> getCurrentSkills() {
+        return currentSkills;
+    }
 
-	@Override
-	public String toString() {
-		return "GenerateRoadmapRequest [faculty=" + faculty + ", roadmapKey=" + roadmapKey + ", degree=" + degree
-				+ ", branch=" + branch + ", specialization=" + specialization + ", targetRole=" + targetRole
-				+ ", currentSkills=" + currentSkills + "]";
-	}
-
+    public void setCurrentSkills(List<String> currentSkills) {
+        this.currentSkills = currentSkills == null
+                ? new ArrayList<>()
+                : new ArrayList<>(currentSkills);
+    }
 }

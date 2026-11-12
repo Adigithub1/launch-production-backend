@@ -12,37 +12,89 @@ import com.launch.interviewservice.mapper.InterviewSessionMapper;
 import com.launch.interviewservice.repository.InterviewSessionRepository;
 import com.launch.interviewservice.service.InterviewSessionService;
 
-import lombok.RequiredArgsConstructor;
-
 @Service
-@RequiredArgsConstructor
 @Transactional
-public class InterviewSessionServiceImpl implements InterviewSessionService {
-	private final InterviewSessionRepository repo;
-	private final InterviewSessionMapper mapper;
+public class InterviewSessionServiceImpl
+        implements InterviewSessionService {
 
-	public InterviewSessionResponse create(InterviewSessionRequest r) {
-		return mapper.toResponse(repo.save(mapper.toEntity(r)));
-	}
+    private final InterviewSessionRepository repo;
+    private final InterviewSessionMapper mapper;
 
-	@Transactional(readOnly = true)
-	public InterviewSessionResponse get(Long id) {
-		return mapper.toResponse(
-				repo.findById(id).orElseThrow(() -> new ResourceNotFoundException("InterviewSession not found")));
-	}
+    public InterviewSessionServiceImpl(
+            InterviewSessionRepository repo,
+            InterviewSessionMapper mapper) {
 
-	@Transactional(readOnly = true)
-	public List<InterviewSessionResponse> list() {
-		return repo.findAll().stream().map(mapper::toResponse).toList();
-	}
+        this.repo = repo;
+        this.mapper = mapper;
+    }
 
-	public InterviewSessionResponse update(Long id, InterviewSessionRequest r) {
-		var e = repo.findById(id).orElseThrow(() -> new ResourceNotFoundException("InterviewSession not found"));
-		mapper.update(e, r);
-		return mapper.toResponse(repo.save(e));
-	}
+    @Override
+    public InterviewSessionResponse create(
+            InterviewSessionRequest request) {
 
-	public void delete(Long id) {
-		repo.deleteById(id);
-	}
+        return mapper.toResponse(
+                repo.save(
+                        mapper.toEntity(request)
+                )
+        );
+    }
+
+    @Override
+    @Transactional(readOnly = true)
+    public InterviewSessionResponse get(Long id) {
+
+        return mapper.toResponse(
+                repo.findById(id)
+                        .orElseThrow(
+                                () -> new ResourceNotFoundException(
+                                        "InterviewSession not found: "
+                                                + id
+                                )
+                        )
+        );
+    }
+
+    @Override
+    @Transactional(readOnly = true)
+    public List<InterviewSessionResponse> list() {
+
+        return repo.findAll()
+                .stream()
+                .map(mapper::toResponse)
+                .toList();
+    }
+
+    @Override
+    public InterviewSessionResponse update(
+            Long id,
+            InterviewSessionRequest request) {
+
+        var entity = repo.findById(id)
+                .orElseThrow(
+                        () -> new ResourceNotFoundException(
+                                "InterviewSession not found: "
+                                        + id
+                        )
+                );
+
+        mapper.update(entity, request);
+
+        return mapper.toResponse(
+                repo.save(entity)
+        );
+    }
+
+    @Override
+    public void delete(Long id) {
+
+        var entity = repo.findById(id)
+                .orElseThrow(
+                        () -> new ResourceNotFoundException(
+                                "InterviewSession not found: "
+                                        + id
+                        )
+                );
+
+        repo.delete(entity);
+    }
 }
