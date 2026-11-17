@@ -21,56 +21,59 @@ import lombok.NoArgsConstructor;
 @Builder
 public class StudentProfile {
 
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
+	private Long id;
 
-    @Column(nullable = false, unique = true)
-    private Long userId;
+	@Column(nullable = false, unique = true)
+	private Long userId;
 
-    private String name;
+	private String name;
 
-    @Column(unique = true)
-    private String email;
+	@Column(unique = true)
+	private String email;
 
-    private String phone;
+	private String phone;
 
-    private String stream;
+	private String stream;
 
-    private String branch;
+	private String branch;
 
-    private String specialization;
+	private String specialization;
 
-    private String targetRole;
+	private String targetRole;
 
-    private String designation;
+	@Column(name = "technology_stack", length = 50)
+	private String stack;
 
-    private String college;
+	private String designation;
 
-    private String graduationYear;
+	private String college;
 
-    @Column(length = 2000)
-    private String skills;
+	private String graduationYear;
 
-    @Column(length = 2000)
-    private String interests;
+	@Column(length = 2000)
+	private String skills;
 
-    private String resumeKey;
+	@Column(length = 2000)
+	private String interests;
 
-    private Instant createdAt;
+	private String resumeKey;
 
-    private Instant updatedAt;
+	private Instant createdAt;
 
-    @PrePersist
-    void create() {
-        createdAt = Instant.now();
-        updatedAt = createdAt;
-    }
+	private Instant updatedAt;
 
-    @PreUpdate
-    void updateTimestamp() {
-        updatedAt = Instant.now();
-    }
+	@PrePersist
+	void create() {
+		createdAt = Instant.now();
+		updatedAt = createdAt;
+	}
+
+	@PreUpdate
+	void updateTimestamp() {
+		updatedAt = Instant.now();
+	}
 
 	public Long getId() {
 		return id;
@@ -208,13 +211,21 @@ public class StudentProfile {
 		this.updatedAt = updatedAt;
 	}
 
+	public String getStack() {
+		return stack;
+	}
+
+	public void setStack(String stack) {
+		this.stack = stack;
+	}
+
 	@Override
 	public String toString() {
 		return "StudentProfile [id=" + id + ", userId=" + userId + ", name=" + name + ", email=" + email + ", phone="
 				+ phone + ", stream=" + stream + ", branch=" + branch + ", specialization=" + specialization
-				+ ", targetRole=" + targetRole + ", designation=" + designation + ", college=" + college
-				+ ", graduationYear=" + graduationYear + ", skills=" + skills + ", interests=" + interests
+				+ ", targetRole=" + targetRole + ", stack=" + stack + ", designation=" + designation + ", college="
+				+ college + ", graduationYear=" + graduationYear + ", skills=" + skills + ", interests=" + interests
 				+ ", resumeKey=" + resumeKey + ", createdAt=" + createdAt + ", updatedAt=" + updatedAt + "]";
 	}
-    
+
 }

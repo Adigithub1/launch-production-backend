@@ -28,8 +28,12 @@ import lombok.RequiredArgsConstructor;
 @CrossOrigin(origins = "http://localhost:5173")
 public class StudentProfileController {
 
-    private final StudentProfileService service;
+	 private final StudentProfileService service;
 
+	    public StudentProfileController(StudentProfileService service) {
+	        this.service = service;
+	    }
+	    
     @PostMapping
     public ResponseEntity<StudentProfileResponse> create(
             @Valid

@@ -29,6 +29,7 @@ public class StudentProfileResponse {
     private String specialization;
 
     private String targetRole;
+    private String stack;
 
     private String designation;
 
@@ -191,15 +192,22 @@ public class StudentProfileResponse {
 	public void setUpdatedAt(Instant updatedAt) {
 		this.updatedAt = updatedAt;
 	}
+	public String getStack() {
+	    return stack;
+	}
+
+	public void setStack(String stack) {
+	    this.stack = stack;
+	}
 
 	@Override
 	public String toString() {
 		return "StudentProfileResponse [id=" + id + ", userId=" + userId + ", name=" + name + ", email=" + email
 				+ ", phone=" + phone + ", stream=" + stream + ", branch=" + branch + ", specialization="
-				+ specialization + ", targetRole=" + targetRole + ", designation=" + designation + ", college="
-				+ college + ", graduationYear=" + graduationYear + ", skills=" + skills + ", interests=" + interests
-				+ ", resumeKey=" + resumeKey + ", profileCompletion=" + profileCompletion + ", createdAt=" + createdAt
-				+ ", updatedAt=" + updatedAt + "]";
+				+ specialization + ", targetRole=" + targetRole + ", stack=" + stack + ", designation=" + designation
+				+ ", college=" + college + ", graduationYear=" + graduationYear + ", skills=" + skills + ", interests="
+				+ interests + ", resumeKey=" + resumeKey + ", profileCompletion=" + profileCompletion + ", createdAt="
+				+ createdAt + ", updatedAt=" + updatedAt + "]";
 	}
-    
+	
 }

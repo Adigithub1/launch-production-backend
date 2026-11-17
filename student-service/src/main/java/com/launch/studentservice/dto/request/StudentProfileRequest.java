@@ -35,6 +35,7 @@ public class StudentProfileRequest {
     private String interests;
 
     private String resumeKey;
+    private String stack;
 
 	public Long getUserId() {
 		return userId;
@@ -148,12 +149,22 @@ public class StudentProfileRequest {
 		this.resumeKey = resumeKey;
 	}
 
+	public String getStack() {
+	    return stack;
+	}
+
+	public void setStack(String stack) {
+	    this.stack = stack;
+	}
+
 	@Override
 	public String toString() {
 		return "StudentProfileRequest [userId=" + userId + ", name=" + name + ", email=" + email + ", phone=" + phone
 				+ ", stream=" + stream + ", branch=" + branch + ", specialization=" + specialization + ", targetRole="
 				+ targetRole + ", designation=" + designation + ", college=" + college + ", graduationYear="
-				+ graduationYear + ", skills=" + skills + ", interests=" + interests + ", resumeKey=" + resumeKey + "]";
+				+ graduationYear + ", skills=" + skills + ", interests=" + interests + ", resumeKey=" + resumeKey
+				+ ", stack=" + stack + "]";
 	}
+	
     
 }

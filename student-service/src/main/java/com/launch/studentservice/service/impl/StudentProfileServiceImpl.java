@@ -100,23 +100,89 @@ public class StudentProfileServiceImpl implements StudentProfileService {
 	            .distinct()
 	            .toList();
 	}
-	private void publishIfReady(StudentProfile e) {
-		if (e.getId() == null || e.getTargetRole() == null || e.getTargetRole().isBlank())
-			return;
-		StudentProfileCompletedEvent p = new StudentProfileCompletedEvent();
-		p.setStudentId(e.getId());
-		p.setUserId(e.getUserId());
-		p.setStream(e.getStream());
-		p.setDegree(null);
-		p.setBranch(e.getBranch());
-		p.setSpecialization(e.getSpecialization());
-		p.setTargetRole(e.getTargetRole());
-		p.setGraduationYear(e.getGraduationYear());
-		p.setCurrentSkills(toList(e.getSkills()));
-		p.setInterests(toList(e.getInterests()));
-		EventEnvelope<StudentProfileCompletedEvent> event = EventEnvelope.create("STUDENT_PROFILE_COMPLETED",
-				"STUDENT_PROFILE", e.getId().toString(), "student-service", p);
-		outboxService.enqueue("launch.student-profile-completed.v1", e.getId().toString(), "STUDENT_PROFILE",
-				e.getId().toString(), event.getEventType(), event);
+	private String buildRoadmapKey(String targetRole, String stack) {
+
+	    if (targetRole == null || targetRole.isBlank()) {
+	        return null;
+	    }
+
+	    String roleKey = targetRole.trim()
+	            .toLowerCase()
+	            .replace("&", "and")
+	            .replaceAll("[^a-z0-9]+", "-")
+	            .replaceAll("^-|-$", "");
+
+	    if (!"full-stack-engineer".equals(roleKey)) {
+	        return roleKey;
+	    }
+
+	    if (stack == null || stack.isBlank()) {
+	        return null;
+	    }
+
+	    String stackKey = stack.trim()
+	            .toLowerCase()
+	            .replaceAll("[^a-z0-9]+", "-")
+	            .replaceAll("^-|-$", "");
+
+	    return roleKey + "-" + stackKey;
 	}
+	private void publishIfReady(StudentProfile e) {
+
+    if (e.getId() == null
+            || e.getTargetRole() == null
+            || e.getTargetRole().isBlank()) {
+        return;
+    }
+
+    // Full Stack requires an explicit technology stack.
+    if ("Full Stack Engineer".equalsIgnoreCase(e.getTargetRole())
+            && (e.getStack() == null || e.getStack().isBlank())) {
+
+        throw new ResponseStatusException(
+                HttpStatus.BAD_REQUEST,
+                "Technology stack is required for Full Stack Engineer"
+        );
+    }
+
+    StudentProfileCompletedEvent p = new StudentProfileCompletedEvent();
+
+    p.setStudentId(e.getId());
+    p.setUserId(e.getUserId());
+    p.setStream(e.getStream());
+    p.setDegree(null);
+    p.setBranch(e.getBranch());
+    p.setSpecialization(e.getSpecialization());
+
+    p.setTargetRole(e.getTargetRole());
+    p.setStack(e.getStack());
+    p.setRoadmapKey(
+            buildRoadmapKey(
+                    e.getTargetRole(),
+                    e.getStack()
+            )
+    );
+
+    p.setGraduationYear(e.getGraduationYear());
+    p.setCurrentSkills(toList(e.getSkills()));
+    p.setInterests(toList(e.getInterests()));
+
+    EventEnvelope<StudentProfileCompletedEvent> event =
+            EventEnvelope.create(
+                    "STUDENT_PROFILE_COMPLETED",
+                    "STUDENT_PROFILE",
+                    e.getId().toString(),
+                    "student-service",
+                    p
+            );
+
+    outboxService.enqueue(
+            "launch.student-profile-completed.v1",
+            e.getId().toString(),
+            "STUDENT_PROFILE",
+            e.getId().toString(),
+            event.getEventType(),
+            event
+    );
+}
 }

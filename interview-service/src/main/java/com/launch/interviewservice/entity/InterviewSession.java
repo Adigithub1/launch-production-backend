@@ -20,6 +20,13 @@ public class InterviewSession {
 
     private String roadmapKey;
 
+    private Long projectId;
+
+    private String projectTitle;
+
+    @Column(columnDefinition = "TEXT")
+    private String projectEvidenceSummary;
+
     @Column(nullable = false)
     private String targetRole;
 
@@ -62,6 +69,12 @@ public class InterviewSession {
     public void setStudentId(Long studentId) { this.studentId = studentId; }
     public String getRoadmapKey() { return roadmapKey; }
     public void setRoadmapKey(String roadmapKey) { this.roadmapKey = roadmapKey; }
+    public Long getProjectId() { return projectId; }
+    public void setProjectId(Long projectId) { this.projectId = projectId; }
+    public String getProjectTitle() { return projectTitle; }
+    public void setProjectTitle(String projectTitle) { this.projectTitle = projectTitle; }
+    public String getProjectEvidenceSummary() { return projectEvidenceSummary; }
+    public void setProjectEvidenceSummary(String projectEvidenceSummary) { this.projectEvidenceSummary = projectEvidenceSummary; }
     public String getTargetRole() { return targetRole; }
     public void setTargetRole(String targetRole) { this.targetRole = targetRole; }
     public String getInterviewType() { return interviewType; }

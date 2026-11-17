@@ -39,11 +39,15 @@ public class InterviewService {
             ? 5
             : Math.max(3, Math.min(10, request.maximumQuestions()));
 
-        String firstQuestion = ai.firstQuestion(role, type, difficulty, language);
+        String projectContext = projectContext(request.projectTitle(), request.projectEvidenceSummary());
+        String firstQuestion = ai.firstQuestion(role, type, difficulty, language, projectContext);
 
         InterviewSession session = new InterviewSession();
         session.setStudentId(request.studentId());
         session.setRoadmapKey(request.roadmapKey());
+        session.setProjectId(request.projectId());
+        session.setProjectTitle(clean(request.projectTitle(), 300));
+        session.setProjectEvidenceSummary(clean(request.projectEvidenceSummary(), 4000));
         session.setTargetRole(role);
         session.setInterviewType(type);
         session.setDifficulty(difficulty);
@@ -79,7 +83,8 @@ public class InterviewService {
             session.getInterviewType(),
             session.getCurrentQuestion(),
             answer,
-            nextNumber
+            nextNumber,
+            projectContext(session.getProjectTitle(), session.getProjectEvidenceSummary())
         );
 
         session.setCurrentQuestionNumber(nextNumber);
@@ -105,7 +110,8 @@ public class InterviewService {
     }
 
     private InterviewResponse completeEntity(InterviewSession session) {
-        String feedback = ai.evaluate(session.getTargetRole(), session.getTranscript());
+        String feedback = ai.evaluate(session.getTargetRole(), session.getTranscript(),
+                projectContext(session.getProjectTitle(), session.getProjectEvidenceSummary()));
         session.setFinalFeedback(feedback);
         session.setOverallScore(parseScore(feedback));
         session.setStatus("COMPLETED");
@@ -136,6 +142,17 @@ public class InterviewService {
         return value == null || value.isBlank() ? defaultValue : value.trim();
     }
 
+    private String projectContext(String title, String evidence) {
+        if ((title == null || title.isBlank()) && (evidence == null || evidence.isBlank())) return "";
+        return "Project: " + value(title, "Student project") + ". Evidence: " + value(evidence, "No evidence summary supplied.");
+    }
+
+    private String clean(String value, int maximum) {
+        if (value == null) return null;
+        String trimmed = value.trim();
+        return trimmed.length() <= maximum ? trimmed : trimmed.substring(0, maximum);
+    }
+
     private InterviewResponse response(InterviewSession session) {
         return new InterviewResponse(
             session.getId(),
@@ -144,7 +161,11 @@ public class InterviewService {
             session.getMaximumQuestions(),
             session.getCurrentQuestion(),
             session.getOverallScore(),
-            session.getFinalFeedback()
+            session.getFinalFeedback(),
+            session.getInterviewType(),
+            session.getDifficulty(),
+            session.getProjectTitle(),
+            session.getStartedAt()
         );
     }
 }

@@ -1,0 +1,17 @@
+ALTER TABLE interview_sessions ADD COLUMN IF NOT EXISTS roadmap_key TEXT;
+ALTER TABLE interview_sessions ADD COLUMN IF NOT EXISTS target_role TEXT;
+ALTER TABLE interview_sessions ADD COLUMN IF NOT EXISTS interview_type TEXT;
+ALTER TABLE interview_sessions ADD COLUMN IF NOT EXISTS difficulty TEXT;
+ALTER TABLE interview_sessions ADD COLUMN IF NOT EXISTS language TEXT;
+ALTER TABLE interview_sessions ADD COLUMN IF NOT EXISTS current_question_number INTEGER;
+ALTER TABLE interview_sessions ADD COLUMN IF NOT EXISTS maximum_questions INTEGER;
+ALTER TABLE interview_sessions ADD COLUMN IF NOT EXISTS current_question TEXT;
+ALTER TABLE interview_sessions ADD COLUMN IF NOT EXISTS transcript TEXT;
+ALTER TABLE interview_sessions ADD COLUMN IF NOT EXISTS final_feedback TEXT;
+ALTER TABLE interview_sessions ADD COLUMN IF NOT EXISTS overall_score INTEGER;
+ALTER TABLE interview_sessions ADD COLUMN IF NOT EXISTS started_at TIMESTAMPTZ;
+ALTER TABLE interview_sessions ADD COLUMN IF NOT EXISTS completed_at TIMESTAMPTZ;
+ALTER TABLE interview_sessions ADD COLUMN IF NOT EXISTS project_id BIGINT;
+ALTER TABLE interview_sessions ADD COLUMN IF NOT EXISTS project_title TEXT;
+ALTER TABLE interview_sessions ADD COLUMN IF NOT EXISTS project_evidence_summary TEXT;
+CREATE INDEX IF NOT EXISTS idx_interview_student_started ON interview_sessions(student_id, started_at DESC);

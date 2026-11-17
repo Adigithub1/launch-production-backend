@@ -39,6 +39,9 @@ public class StudentProfileCompletedListener {
 		String specialization = text(p, "specialization");
 		r.setBranch(specialization == null || specialization.isBlank() ? text(p, "branch") : specialization);
 		r.setTargetRole(text(p, "targetRole"));
+		r.setStack(text(p, "stack"));
+		r.setRoadmapKey(text(p, "roadmapKey"));
+		r.setCurrentSkills(stringList(p, "currentSkills"));
 		roadmapService.generate(studentId, r);
 		ProcessedEvent done = new ProcessedEvent();
 		done.setEventId(eventId);
@@ -53,4 +56,22 @@ public class StudentProfileCompletedListener {
 		JsonNode v = node.get(name);
 		return v == null || v.isNull() ? null : v.asText();
 	}
+	private java.util.List<String> stringList(JsonNode node, String name) {
+        JsonNode value = node.get(name);
+
+        if (value == null || !value.isArray()) {
+                return java.util.List.of();
+        }
+
+        java.util.List<String> result = new java.util.ArrayList<>();
+
+        value.forEach(item -> {
+                String text = item.asText("").trim();
+                if (!text.isBlank()) {
+                        result.add(text);
+                }
+        });
+
+        return result;
+}
 }

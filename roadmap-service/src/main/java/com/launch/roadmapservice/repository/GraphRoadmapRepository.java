@@ -9,4 +9,6 @@ import com.launch.roadmapservice.entity.GraphRoadmap;
 public interface GraphRoadmapRepository extends JpaRepository<GraphRoadmap, Long> {
 
 	Optional<GraphRoadmap> findByStudentIdAndRoadmapKey(Long studentId, String roadmapKey);
+
+	Optional<GraphRoadmap> findFirstByStudentIdOrderByIdDesc(Long studentId);
 }

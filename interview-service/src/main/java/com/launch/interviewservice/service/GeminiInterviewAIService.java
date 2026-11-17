@@ -34,7 +34,8 @@ public class GeminiInterviewAIService {
             String role,
             String type,
             String difficulty,
-            String language) {
+            String language,
+            String projectContext) {
 
         String prompt =
                 "Act as a professional mock interviewer. "
@@ -46,6 +47,7 @@ public class GeminiInterviewAIService {
                 + role
                 + ". Language: "
                 + language
+                + projectInstruction(projectContext)
                 + ". Return only the interview question.";
 
         return generate(prompt);
@@ -56,13 +58,15 @@ public class GeminiInterviewAIService {
             String type,
             String question,
             String answer,
-            int nextNumber) {
+            int nextNumber,
+            String projectContext) {
 
         String prompt =
                 "Act as a professional mock interviewer for the role "
                 + role
                 + ". Interview type: "
                 + type
+                + projectInstruction(projectContext)
                 + ". Previous question: "
                 + question
                 + ". Candidate answer: "
@@ -78,11 +82,13 @@ public class GeminiInterviewAIService {
 
     public String evaluate(
             String role,
-            String transcript) {
+            String transcript,
+            String projectContext) {
 
         String prompt =
                 "Evaluate the following mock interview for the target role "
                 + role
+                + projectInstruction(projectContext)
                 + ". "
                 + "Return the evaluation using exactly this structure:\n"
                 + "SCORE: <0-100>\n"
@@ -97,6 +103,12 @@ public class GeminiInterviewAIService {
                 + transcript;
 
         return generate(prompt);
+    }
+
+    private String projectInstruction(String projectContext) {
+        return projectContext == null || projectContext.isBlank()
+                ? ""
+                : ". Ground project questions in this submitted evidence (do not invent details): " + projectContext.trim();
     }
 
     private String generate(String prompt) {

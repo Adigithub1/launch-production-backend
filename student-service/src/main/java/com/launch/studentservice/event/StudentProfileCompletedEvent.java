@@ -15,6 +15,8 @@ public class StudentProfileCompletedEvent {
 	private String graduationYear;
 	private List<String> currentSkills = new ArrayList<>();
 	private List<String> interests = new ArrayList<>();
+	private String stack;
+	private String roadmapKey;
 
 	public StudentProfileCompletedEvent() {
 	}
@@ -105,5 +107,21 @@ public class StudentProfileCompletedEvent {
 
 	public void setInterests(List<String> v) {
 		interests = v == null ? new ArrayList<>() : v;
+	}
+
+	public String getStack() {
+		return stack;
+	}
+
+	public void setStack(String stack) {
+		this.stack = stack;
+	}
+
+	public String getRoadmapKey() {
+		return roadmapKey;
+	}
+
+	public void setRoadmapKey(String roadmapKey) {
+		this.roadmapKey = roadmapKey;
 	}
 }
