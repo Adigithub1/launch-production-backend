@@ -1,5 +1,6 @@
 package com.launch.interviewservice.service;
 
+import com.launch.interviewservice.game.GameEvents;
 import java.time.Instant;
 import java.util.List;
 import java.util.regex.Pattern;
@@ -114,9 +115,25 @@ public class InterviewService {
                 projectContext(session.getProjectTitle(), session.getProjectEvidenceSummary()));
         session.setFinalFeedback(feedback);
         session.setOverallScore(parseScore(feedback));
+        boolean firstCompletion = !"COMPLETED".equals(session.getStatus());
         session.setStatus("COMPLETED");
         session.setCompletedAt(Instant.now());
-        return response(repository.save(session));
+        InterviewSession saved = repository.save(session);
+        if (firstCompletion && answeredEnough(saved)) {
+            GameEvents.send("INTERVIEW_COMPLETED", saved.getStudentId(), String.valueOf(saved.getId()), saved.getRoundType());
+        }
+        return response(saved);
+    }
+
+    /** XP only when the student really took part: at least min(3, number of questions) answers in the transcript. */
+    private boolean answeredEnough(InterviewSession s) {
+        String t = s.getTranscript();
+        if (t == null) return false;
+        java.util.regex.Matcher m = java.util.regex.Pattern.compile("(?m)^A\\d+:").matcher(t);
+        int answers = 0;
+        while (m.find()) answers++;
+        int max = s.getMaximumQuestions() == null ? 5 : s.getMaximumQuestions();
+        return answers >= Math.max(1, Math.min(3, max));
     }
 
     private int parseScore(String text) {

@@ -1,5 +1,6 @@
 package com.launch.studentservice.service.impl;
 
+import com.launch.studentservice.game.GameEvents;
 import java.util.List;
 
 import org.springframework.http.HttpStatus;
@@ -144,6 +145,8 @@ public class StudentProfileServiceImpl implements StudentProfileService {
                 "Technology stack is required for Full Stack Engineer"
         );
     }
+
+    GameEvents.send("PROFILE_COMPLETED", e.getId(), "profile-" + e.getId(), null);
 
     StudentProfileCompletedEvent p = new StudentProfileCompletedEvent();
 

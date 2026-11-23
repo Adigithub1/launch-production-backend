@@ -1,5 +1,6 @@
 package com.launch.learningservice.service;
 
+import com.launch.learningservice.game.GameEvents;
 import static com.launch.learningservice.dto.LearningDtos.*;
 
 import java.util.HashSet;
@@ -126,6 +127,9 @@ public class LearningSyncService {
             course.setStatus("NOT_STARTED");
         }
         repo.save(course);
+        if (completed) {
+            GameEvents.send("COURSE_COMPLETED", studentId, key + ":" + nodeKey, null);
+        }
         if ("COMPLETED".equals(course.getStatus())
                 && "ROADMAP".equals(course.getSourceType())) {
             roadmap.done(studentId, key, nodeKey);

@@ -1,5 +1,6 @@
 package com.launch.projectservice.service;
 
+import com.launch.projectservice.game.GameEvents;
 import java.time.Instant;
 import java.util.Arrays;
 import java.util.LinkedHashSet;
@@ -58,6 +59,7 @@ public class ProjectExperienceService {
         Project project = requireProject(studentId, roadmapKey, nodeKey);
         ProjectWorkspace workspace = workspace(project);
         Set<String> completed = new LinkedHashSet<>();
+        Set<String> milestonesBefore = new LinkedHashSet<>(completed(workspace));
         if (request.completedMilestones() != null) {
             request.completedMilestones().stream().filter(MILESTONE_KEYS::contains).forEach(completed::add);
             workspace.setCompletedMilestones(String.join(",", completed));
@@ -70,6 +72,11 @@ public class ProjectExperienceService {
         if ("NOT_STARTED".equals(workspace.getStatus())) workspace.setStatus("BUILDING");
 
         int progress = Math.min(90, completed.size() * 18);
+        for (String milestone : completed) {
+            if (!milestonesBefore.contains(milestone)) {
+                GameEvents.send("PROJECT_MILESTONE", studentId, roadmapKey + ":" + nodeKey + ":" + milestone, null);
+            }
+        }
         project.setProgress(progress);
         project.setStatus("BUILDING");
         projects.save(project);
@@ -108,6 +115,9 @@ public class ProjectExperienceService {
 
         projects.save(project);
         workspaces.save(workspace);
+        if (passed) {
+            GameEvents.send("PROJECT_VERIFIED", studentId, roadmapKey.trim().toLowerCase() + ":" + nodeKey, null);
+        }
         return response(project, workspace);
     }
 

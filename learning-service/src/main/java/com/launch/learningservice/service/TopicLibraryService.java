@@ -1,5 +1,6 @@
 package com.launch.learningservice.service;
 
+import com.launch.learningservice.game.GameEvents;
 import static com.launch.learningservice.dto.TopicLibraryDtos.*;
 
 import java.sql.Timestamp;
@@ -90,6 +91,9 @@ public class TopicLibraryService {
           VALUES(?,?,?,?,?,?,CASE WHEN ?>0 THEN now() END,CASE WHEN ?='COMPLETED' THEN now() END,now())
           ON CONFLICT(student_id,topic_id) DO UPDATE SET content_version_id=EXCLUDED.content_version_id,status=EXCLUDED.status,percent=EXCLUDED.percent,needs_review=EXCLUDED.needs_review,completed_at=CASE WHEN EXCLUDED.status='COMPLETED' THEN COALESCE(student_topic_progress.completed_at,now()) ELSE student_topic_progress.completed_at END,updated_at=now()
           """,studentId,topicId,version,status,percent,Boolean.TRUE.equals(request.needsReview()),percent,status);
+        if ("COMPLETED".equals(status)) {
+            GameEvents.send("TOPIC_COMPLETED", studentId, "topic:" + topicId, null);
+        }
         return new Progress(status,percent,Boolean.TRUE.equals(request.needsReview()),version);
     }
 
