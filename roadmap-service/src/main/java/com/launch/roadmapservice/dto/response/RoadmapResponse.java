@@ -7,6 +7,7 @@ public class RoadmapResponse {
 	private Long id;
 	private Long studentId;
 	private Long version;
+	private String roadmapKey;
 
 	private String targetRole;
 	private String label;
@@ -66,6 +67,14 @@ public class RoadmapResponse {
 
 	public void setVersion(Long version) {
 		this.version = version;
+	}
+
+	public String getRoadmapKey() {
+		return roadmapKey;
+	}
+
+	public void setRoadmapKey(String roadmapKey) {
+		this.roadmapKey = roadmapKey;
 	}
 
 	public String getTargetRole() {

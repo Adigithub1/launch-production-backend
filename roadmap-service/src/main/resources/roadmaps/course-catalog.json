@@ -1,0 +1,1966 @@
+{
+  "version": 2,
+  "foundationCourses": [
+    {
+      "nodeKey": "quantitative-aptitude",
+      "title": "Quantitative Aptitude",
+      "category": "Placement Foundation",
+      "durationMinutes": 180,
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "nodeKey": "logical-reasoning",
+      "title": "Logical Reasoning",
+      "category": "Placement Foundation",
+      "durationMinutes": 240,
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "nodeKey": "verbal-ability",
+      "title": "Verbal Ability",
+      "category": "Placement Foundation",
+      "durationMinutes": 300,
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "nodeKey": "communication",
+      "title": "Professional Communication",
+      "category": "Career Foundation",
+      "durationMinutes": 180,
+      "difficulty": "FOUNDATION"
+    }
+  ],
+  "roadmaps": {
+    "electrical-design-engineer": {
+      "faculty": "Engineering",
+      "branch": "Electrical Engineering",
+      "targetRole": "Electrical Design Engineer",
+      "courses": [
+        {
+          "nodeKey": "circuit-analysis",
+          "title": "Circuit Analysis",
+          "category": "Electrical Core",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "electrical-machines",
+          "title": "Electrical Machines",
+          "category": "Electrical Core",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "power-systems",
+          "title": "Power Systems",
+          "category": "Electrical Core",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "protection-systems",
+          "title": "Protection Systems",
+          "category": "Electrical Design",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "autocad-electrical",
+          "title": "AutoCAD Electrical",
+          "category": "Design Tools",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "etap",
+          "title": "ETAP",
+          "category": "Design Tools",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "plc-scada",
+          "title": "PLC and SCADA",
+          "category": "Automation",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "electrical-system-design",
+          "title": "Electrical System Design",
+          "category": "Electrical Design",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 420
+        },
+        {
+          "nodeKey": "substation-design",
+          "title": "Substation Design",
+          "category": "Electrical Design",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 360
+        }
+      ],
+      "educationLevel": "UG"
+    },
+    "software-developer": {
+      "faculty": "Engineering",
+      "branch": "CSE / IT",
+      "targetRole": "Software Developer",
+      "courses": [
+        {
+          "nodeKey": "programming-foundations",
+          "title": "Programming Foundations",
+          "category": "Programming",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "data-structures",
+          "title": "Data Structures and Algorithms",
+          "category": "Computer Science",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 480
+        },
+        {
+          "nodeKey": "databases",
+          "title": "Databases and SQL",
+          "category": "Backend",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "web-fundamentals",
+          "title": "Web Fundamentals",
+          "category": "Web",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "java-spring",
+          "title": "Java and Spring Boot",
+          "category": "Backend",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 600
+        },
+        {
+          "nodeKey": "react",
+          "title": "React",
+          "category": "Frontend",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 420
+        },
+        {
+          "nodeKey": "testing",
+          "title": "Software Testing",
+          "category": "Quality",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "devops-basics",
+          "title": "DevOps Basics",
+          "category": "Delivery",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        }
+      ],
+      "educationLevel": "UG"
+    },
+    "vlsi-design-engineer": {
+      "faculty": "Engineering",
+      "branch": "ECE / EEE",
+      "targetRole": "VLSI Design Engineer",
+      "courses": [
+        {
+          "nodeKey": "digital-electronics",
+          "title": "Digital Electronics",
+          "category": "Electronics Core",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "cmos",
+          "title": "CMOS Fundamentals",
+          "category": "VLSI",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "verilog",
+          "title": "Verilog HDL",
+          "category": "VLSI",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 420
+        },
+        {
+          "nodeKey": "systemverilog",
+          "title": "SystemVerilog",
+          "category": "Verification",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 420
+        },
+        {
+          "nodeKey": "rtl-design",
+          "title": "RTL Design",
+          "category": "VLSI",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 480
+        },
+        {
+          "nodeKey": "sta",
+          "title": "Static Timing Analysis",
+          "category": "VLSI",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "physical-design",
+          "title": "Physical Design",
+          "category": "VLSI",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 480
+        },
+        {
+          "nodeKey": "verification",
+          "title": "Functional Verification",
+          "category": "Verification",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 480
+        }
+      ],
+      "educationLevel": "UG"
+    },
+    "mechanical-design-engineer": {
+      "faculty": "Engineering",
+      "branch": "Mechanical Engineering",
+      "targetRole": "Mechanical Design Engineer",
+      "courses": [
+        {
+          "nodeKey": "engineering-mechanics",
+          "title": "Engineering Mechanics",
+          "category": "Mechanical Core",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "strength-materials",
+          "title": "Strength of Materials",
+          "category": "Mechanical Core",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "machine-design",
+          "title": "Machine Design",
+          "category": "Design",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 480
+        },
+        {
+          "nodeKey": "cad",
+          "title": "CAD Modelling",
+          "category": "Design Tools",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 420
+        },
+        {
+          "nodeKey": "solidworks",
+          "title": "SolidWorks",
+          "category": "Design Tools",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 420
+        },
+        {
+          "nodeKey": "fea",
+          "title": "Finite Element Analysis",
+          "category": "Simulation",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 420
+        },
+        {
+          "nodeKey": "manufacturing",
+          "title": "Manufacturing Processes",
+          "category": "Manufacturing",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "gd-t",
+          "title": "GD&T",
+          "category": "Design",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 300
+        }
+      ],
+      "educationLevel": "UG"
+    },
+    "civil-design-engineer": {
+      "faculty": "Engineering",
+      "branch": "Civil Engineering",
+      "targetRole": "Civil Design Engineer",
+      "courses": [
+        {
+          "nodeKey": "engineering-drawing",
+          "title": "Engineering Drawing",
+          "category": "Civil Core",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "structural-analysis",
+          "title": "Structural Analysis",
+          "category": "Structures",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 420
+        },
+        {
+          "nodeKey": "rcc",
+          "title": "RCC Design",
+          "category": "Structures",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 420
+        },
+        {
+          "nodeKey": "steel-design",
+          "title": "Steel Design",
+          "category": "Structures",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "autocad-civil",
+          "title": "AutoCAD Civil",
+          "category": "Design Tools",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "staad-pro",
+          "title": "STAAD.Pro",
+          "category": "Design Tools",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 420
+        },
+        {
+          "nodeKey": "quantity-survey",
+          "title": "Quantity Surveying",
+          "category": "Construction",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "project-planning",
+          "title": "Construction Project Planning",
+          "category": "Construction",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 300
+        }
+      ],
+      "educationLevel": "UG"
+    },
+    "bca-full-stack-developer": {
+      "faculty": "Computer Applications",
+      "branch": "BCA",
+      "targetRole": "Full Stack Developer",
+      "courses": [
+        {
+          "nodeKey": "computer-fundamentals",
+          "title": "Computer Fundamentals",
+          "category": "Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 180
+        },
+        {
+          "nodeKey": "c-programming",
+          "title": "C Programming",
+          "category": "Programming",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "oop-java",
+          "title": "OOP with Java",
+          "category": "Programming",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 420
+        },
+        {
+          "nodeKey": "dbms-sql",
+          "title": "DBMS and SQL",
+          "category": "Database",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "html-css-js",
+          "title": "HTML CSS JavaScript",
+          "category": "Frontend",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 480
+        },
+        {
+          "nodeKey": "react-bca",
+          "title": "React",
+          "category": "Frontend",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 420
+        },
+        {
+          "nodeKey": "spring-boot-bca",
+          "title": "Spring Boot",
+          "category": "Backend",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 480
+        },
+        {
+          "nodeKey": "fullstack-project",
+          "title": "Full Stack Integration",
+          "category": "Application",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 420
+        }
+      ],
+      "educationLevel": "UG"
+    },
+    "mba-marketing-manager": {
+      "faculty": "MBA",
+      "branch": "Marketing",
+      "targetRole": "Marketing Manager",
+      "courses": [
+        {
+          "nodeKey": "marketing-fundamentals",
+          "title": "Marketing Fundamentals",
+          "category": "Management Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "consumer-behaviour",
+          "title": "Consumer Behaviour",
+          "category": "Marketing",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "market-research",
+          "title": "Market Research",
+          "category": "Marketing",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "segmentation-positioning",
+          "title": "Segmentation and Positioning",
+          "category": "Strategy",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "brand-management",
+          "title": "Brand Management",
+          "category": "Marketing",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "digital-marketing",
+          "title": "Digital Marketing",
+          "category": "Digital",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 420
+        },
+        {
+          "nodeKey": "seo-sem",
+          "title": "SEO and SEM",
+          "category": "Digital",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "marketing-analytics",
+          "title": "Marketing Analytics",
+          "category": "Analytics",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "campaign-management",
+          "title": "Campaign Management",
+          "category": "Operations",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 300
+        }
+      ],
+      "educationLevel": "PG"
+    },
+    "mba-finance-analyst": {
+      "faculty": "MBA",
+      "branch": "Finance",
+      "targetRole": "Finance Analyst",
+      "courses": [
+        {
+          "nodeKey": "accounting-managers",
+          "title": "Accounting for Managers",
+          "category": "Finance Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "corporate-finance",
+          "title": "Corporate Finance",
+          "category": "Finance",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "financial-markets",
+          "title": "Financial Markets",
+          "category": "Finance",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "financial-modelling",
+          "title": "Financial Modelling in Excel",
+          "category": "Analytics",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 420
+        },
+        {
+          "nodeKey": "valuation",
+          "title": "Business Valuation",
+          "category": "Finance",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "risk-management",
+          "title": "Financial Risk Management",
+          "category": "Risk",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "powerbi-finance",
+          "title": "Power BI for Finance",
+          "category": "Analytics",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "investment-analysis",
+          "title": "Investment Analysis",
+          "category": "Finance",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 360
+        }
+      ],
+      "educationLevel": "PG"
+    },
+    "mba-hr-manager": {
+      "faculty": "MBA",
+      "branch": "Human Resources",
+      "targetRole": "HR Manager",
+      "courses": [
+        {
+          "nodeKey": "ob",
+          "title": "Organizational Behaviour",
+          "category": "Management Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "hrm",
+          "title": "Human Resource Management",
+          "category": "HR",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "talent-acquisition",
+          "title": "Talent Acquisition",
+          "category": "HR",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "learning-development",
+          "title": "Learning and Development",
+          "category": "HR",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "performance-management",
+          "title": "Performance Management",
+          "category": "HR",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "labour-law",
+          "title": "Labour Law and Compliance",
+          "category": "Compliance",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "hr-analytics",
+          "title": "HR Analytics",
+          "category": "Analytics",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "employee-relations",
+          "title": "Employee Relations",
+          "category": "HR",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 300
+        }
+      ],
+      "educationLevel": "PG"
+    },
+    "mba-business-analyst": {
+      "faculty": "MBA",
+      "branch": "Business Analytics",
+      "targetRole": "Business Analyst",
+      "courses": [
+        {
+          "nodeKey": "business-statistics",
+          "title": "Business Statistics",
+          "category": "Analytics Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "excel-analytics",
+          "title": "Excel for Analytics",
+          "category": "Analytics",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "sql-business",
+          "title": "SQL for Business",
+          "category": "Analytics",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "powerbi-business",
+          "title": "Power BI",
+          "category": "Analytics",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "requirements",
+          "title": "Requirements Analysis",
+          "category": "Business Analysis",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "process-modelling",
+          "title": "Process Modelling",
+          "category": "Business Analysis",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "agile-ba",
+          "title": "Agile Business Analysis",
+          "category": "Delivery",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "business-case",
+          "title": "Business Case Development",
+          "category": "Strategy",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 300
+        }
+      ],
+      "educationLevel": "PG"
+    },
+    "bba-business-development": {
+      "faculty": "BBA",
+      "branch": "General Management",
+      "targetRole": "Business Development Executive",
+      "courses": [
+        {
+          "nodeKey": "management-principles",
+          "title": "Principles of Management",
+          "category": "Management Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "business-communication",
+          "title": "Business Communication",
+          "category": "Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "sales-fundamentals",
+          "title": "Sales Fundamentals",
+          "category": "Sales",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "market-research-bba",
+          "title": "Market Research",
+          "category": "Marketing",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "crm-bba",
+          "title": "CRM Fundamentals",
+          "category": "Operations",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "negotiation",
+          "title": "Negotiation Skills",
+          "category": "Sales",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "business-analytics-bba",
+          "title": "Business Analytics Basics",
+          "category": "Analytics",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "account-management",
+          "title": "Account Management",
+          "category": "Sales",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 300
+        }
+      ],
+      "educationLevel": "UG"
+    },
+    "bcom-accountant": {
+      "faculty": "Commerce",
+      "branch": "BCom",
+      "targetRole": "Accountant",
+      "courses": [
+        {
+          "nodeKey": "accounting-principles",
+          "title": "Accounting Principles",
+          "category": "Accounting Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "journal-ledger",
+          "title": "Journal and Ledger",
+          "category": "Accounting",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "trial-balance",
+          "title": "Trial Balance",
+          "category": "Accounting",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "financial-statements",
+          "title": "Financial Statements",
+          "category": "Accounting",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "cost-accounting",
+          "title": "Cost Accounting",
+          "category": "Accounting",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "taxation-gst",
+          "title": "Taxation and GST",
+          "category": "Compliance",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 420
+        },
+        {
+          "nodeKey": "tally-erp",
+          "title": "Tally / ERP Accounting",
+          "category": "Tools",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "excel-accounting",
+          "title": "Excel for Accounting",
+          "category": "Tools",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "audit-basics",
+          "title": "Audit Fundamentals",
+          "category": "Audit",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 300
+        }
+      ],
+      "educationLevel": "UG"
+    },
+    "bsc-data-analyst": {
+      "faculty": "Science",
+      "branch": "BSc / Statistics / Mathematics",
+      "targetRole": "Data Analyst",
+      "courses": [
+        {
+          "nodeKey": "statistics-foundations",
+          "title": "Statistics Foundations",
+          "category": "Data Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "excel-data",
+          "title": "Excel for Data Analysis",
+          "category": "Analytics",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "sql-data",
+          "title": "SQL for Analysis",
+          "category": "Analytics",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "python-data",
+          "title": "Python for Data Analysis",
+          "category": "Analytics",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 420
+        },
+        {
+          "nodeKey": "pandas-eda",
+          "title": "Pandas and EDA",
+          "category": "Analytics",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 420
+        },
+        {
+          "nodeKey": "powerbi-data",
+          "title": "Power BI",
+          "category": "Visualization",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "data-storytelling",
+          "title": "Data Storytelling",
+          "category": "Communication",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "forecasting",
+          "title": "Forecasting Basics",
+          "category": "Analytics",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 300
+        }
+      ],
+      "educationLevel": "UG"
+    },
+    "arts-digital-content": {
+      "faculty": "Arts & Humanities",
+      "branch": "BA",
+      "targetRole": "Digital Content Specialist",
+      "courses": [
+        {
+          "nodeKey": "communication-arts",
+          "title": "Communication Fundamentals",
+          "category": "Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "research-methods",
+          "title": "Research Methods",
+          "category": "Research",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "content-writing",
+          "title": "Content Writing",
+          "category": "Content",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360
+        },
+        {
+          "nodeKey": "visual-storytelling",
+          "title": "Visual Storytelling",
+          "category": "Content",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "social-media",
+          "title": "Social Media Strategy",
+          "category": "Digital",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300
+        },
+        {
+          "nodeKey": "seo-content",
+          "title": "SEO for Content",
+          "category": "Digital",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "content-analytics",
+          "title": "Content Analytics",
+          "category": "Analytics",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 240
+        },
+        {
+          "nodeKey": "portfolio-content",
+          "title": "Digital Portfolio Development",
+          "category": "Portfolio",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 300
+        }
+      ],
+      "educationLevel": "UG"
+    },
+    "class-8-10-coding": {
+      "faculty": "School",
+      "branch": "Class 8-10",
+      "targetRole": "Future Software Developer",
+      "courses": [
+        {
+          "nodeKey": "maths-8-10",
+          "title": "Mathematics",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 600,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "science-8-10",
+          "title": "Science",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 600,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "english-8-10",
+          "title": "English and Communication",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 360,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "social-science-8-10",
+          "title": "Social Science",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 360,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "computer-basics-8-10",
+          "title": "Computer Basics",
+          "category": "Skills",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 240,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "block-coding-8-10",
+          "title": "Block Coding with Scratch",
+          "category": "Coding",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 300,
+          "prerequisites": [
+            "computer-basics-8-10"
+          ]
+        },
+        {
+          "nodeKey": "python-basics-8-10",
+          "title": "Python Basics",
+          "category": "Coding",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 480,
+          "prerequisites": [
+            "block-coding-8-10"
+          ]
+        },
+        {
+          "nodeKey": "python-problems-8-10",
+          "title": "Python Problem Solving",
+          "category": "Coding",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 480,
+          "prerequisites": [
+            "python-basics-8-10",
+            "maths-8-10"
+          ]
+        },
+        {
+          "nodeKey": "java-basics-8-10",
+          "title": "Java Basics",
+          "category": "Coding",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 480,
+          "prerequisites": [
+            "python-basics-8-10"
+          ]
+        },
+        {
+          "nodeKey": "web-basics-8-10",
+          "title": "HTML and CSS Basics",
+          "category": "Coding",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 360,
+          "prerequisites": [
+            "computer-basics-8-10"
+          ]
+        },
+        {
+          "nodeKey": "coding-project-8-10",
+          "title": "Coding Project (Game, Quiz App or Website)",
+          "category": "Project",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 480,
+          "prerequisites": [
+            "python-problems-8-10",
+            "web-basics-8-10"
+          ]
+        },
+        {
+          "nodeKey": "coding-olympiad-8-10",
+          "title": "Coding Olympiad / Competition Practice",
+          "category": "Practice",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 360,
+          "prerequisites": [
+            "python-problems-8-10",
+            "java-basics-8-10"
+          ]
+        },
+        {
+          "nodeKey": "board-exam-10",
+          "title": "Class 10 Board Exam Preparation",
+          "category": "Exams",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 600,
+          "prerequisites": [
+            "maths-8-10",
+            "science-8-10",
+            "english-8-10",
+            "social-science-8-10"
+          ]
+        },
+        {
+          "nodeKey": "stream-selection",
+          "title": "Choose Science (PCM with Computer Science)",
+          "category": "Career Guidance",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 120,
+          "prerequisites": [
+            "board-exam-10",
+            "coding-project-8-10"
+          ]
+        }
+      ],
+      "educationLevel": "SCHOOL_8_10"
+    },
+    "class-8-10-doctor": {
+      "faculty": "School",
+      "branch": "Class 8-10",
+      "targetRole": "Future Doctor",
+      "courses": [
+        {
+          "nodeKey": "maths-8-10",
+          "title": "Mathematics",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 600,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "science-8-10",
+          "title": "Science",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 600,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "english-8-10",
+          "title": "English and Communication",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 360,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "social-science-8-10",
+          "title": "Social Science",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 360,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "computer-basics-8-10",
+          "title": "Computer Basics",
+          "category": "Skills",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 240,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "biology-8-10",
+          "title": "Biology: Cells, Human Body and Health",
+          "category": "Medical Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 480,
+          "prerequisites": [
+            "science-8-10"
+          ]
+        },
+        {
+          "nodeKey": "chemistry-8-10",
+          "title": "Chemistry Basics",
+          "category": "Medical Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 420,
+          "prerequisites": [
+            "science-8-10"
+          ]
+        },
+        {
+          "nodeKey": "physics-8-10",
+          "title": "Physics Basics",
+          "category": "Medical Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 420,
+          "prerequisites": [
+            "science-8-10",
+            "maths-8-10"
+          ]
+        },
+        {
+          "nodeKey": "nso-olympiad-8-10",
+          "title": "Science Olympiad (NSO) / NTSE Practice",
+          "category": "Practice",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 480,
+          "prerequisites": [
+            "biology-8-10",
+            "chemistry-8-10",
+            "physics-8-10"
+          ]
+        },
+        {
+          "nodeKey": "neet-foundation-8-10",
+          "title": "NEET Foundation",
+          "category": "Medical Foundation",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 600,
+          "prerequisites": [
+            "biology-8-10",
+            "chemistry-8-10",
+            "physics-8-10"
+          ]
+        },
+        {
+          "nodeKey": "health-project-8-10",
+          "title": "Health Project (First Aid, Nutrition or Hygiene Survey)",
+          "category": "Project",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300,
+          "prerequisites": [
+            "biology-8-10"
+          ]
+        },
+        {
+          "nodeKey": "board-exam-10",
+          "title": "Class 10 Board Exam Preparation",
+          "category": "Exams",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 600,
+          "prerequisites": [
+            "maths-8-10",
+            "science-8-10",
+            "english-8-10",
+            "social-science-8-10"
+          ]
+        },
+        {
+          "nodeKey": "stream-selection",
+          "title": "Choose Science (PCB: Physics, Chemistry, Biology)",
+          "category": "Career Guidance",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 120,
+          "prerequisites": [
+            "board-exam-10",
+            "neet-foundation-8-10"
+          ]
+        }
+      ],
+      "educationLevel": "SCHOOL_8_10"
+    },
+    "class-8-10-engineer": {
+      "faculty": "School",
+      "branch": "Class 8-10",
+      "targetRole": "Future Engineer",
+      "courses": [
+        {
+          "nodeKey": "maths-8-10",
+          "title": "Mathematics",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 600,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "science-8-10",
+          "title": "Science",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 600,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "english-8-10",
+          "title": "English and Communication",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 360,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "social-science-8-10",
+          "title": "Social Science",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 360,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "computer-basics-8-10",
+          "title": "Computer Basics",
+          "category": "Skills",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 240,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "advanced-maths-8-10",
+          "title": "Advanced Mathematics (Algebra, Geometry)",
+          "category": "Engineering Foundation",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 600,
+          "prerequisites": [
+            "maths-8-10"
+          ]
+        },
+        {
+          "nodeKey": "physics-8-10",
+          "title": "Physics Basics",
+          "category": "Engineering Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 420,
+          "prerequisites": [
+            "science-8-10",
+            "maths-8-10"
+          ]
+        },
+        {
+          "nodeKey": "chemistry-8-10",
+          "title": "Chemistry Basics",
+          "category": "Engineering Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 420,
+          "prerequisites": [
+            "science-8-10"
+          ]
+        },
+        {
+          "nodeKey": "jee-foundation-8-10",
+          "title": "JEE Foundation",
+          "category": "Engineering Foundation",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 600,
+          "prerequisites": [
+            "advanced-maths-8-10",
+            "physics-8-10",
+            "chemistry-8-10"
+          ]
+        },
+        {
+          "nodeKey": "robotics-project-8-10",
+          "title": "Science / Robotics Project",
+          "category": "Project",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 420,
+          "prerequisites": [
+            "physics-8-10",
+            "computer-basics-8-10"
+          ]
+        },
+        {
+          "nodeKey": "olympiad-8-10",
+          "title": "Maths and Science Olympiad Practice",
+          "category": "Practice",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 480,
+          "prerequisites": [
+            "advanced-maths-8-10",
+            "physics-8-10"
+          ]
+        },
+        {
+          "nodeKey": "board-exam-10",
+          "title": "Class 10 Board Exam Preparation",
+          "category": "Exams",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 600,
+          "prerequisites": [
+            "maths-8-10",
+            "science-8-10",
+            "english-8-10",
+            "social-science-8-10"
+          ]
+        },
+        {
+          "nodeKey": "stream-selection",
+          "title": "Choose Science (PCM: Physics, Chemistry, Maths)",
+          "category": "Career Guidance",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 120,
+          "prerequisites": [
+            "board-exam-10",
+            "jee-foundation-8-10"
+          ]
+        }
+      ],
+      "educationLevel": "SCHOOL_8_10"
+    },
+    "class-8-10-commerce": {
+      "faculty": "School",
+      "branch": "Class 8-10",
+      "targetRole": "Future CA / Business Professional",
+      "courses": [
+        {
+          "nodeKey": "maths-8-10",
+          "title": "Mathematics",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 600,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "science-8-10",
+          "title": "Science",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 600,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "english-8-10",
+          "title": "English and Communication",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 360,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "social-science-8-10",
+          "title": "Social Science",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 360,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "computer-basics-8-10",
+          "title": "Computer Basics",
+          "category": "Skills",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 240,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "money-basics-8-10",
+          "title": "Money, Banking and Savings",
+          "category": "Commerce Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 300,
+          "prerequisites": [
+            "maths-8-10"
+          ]
+        },
+        {
+          "nodeKey": "economics-basics-8-10",
+          "title": "Economics Basics",
+          "category": "Commerce Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 360,
+          "prerequisites": [
+            "social-science-8-10"
+          ]
+        },
+        {
+          "nodeKey": "accounting-intro-8-10",
+          "title": "Introduction to Accounting",
+          "category": "Commerce Foundation",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360,
+          "prerequisites": [
+            "money-basics-8-10"
+          ]
+        },
+        {
+          "nodeKey": "spreadsheet-8-10",
+          "title": "Spreadsheets for Beginners",
+          "category": "Skills",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 240,
+          "prerequisites": [
+            "computer-basics-8-10"
+          ]
+        },
+        {
+          "nodeKey": "business-project-8-10",
+          "title": "Mini Business Plan Project",
+          "category": "Project",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360,
+          "prerequisites": [
+            "accounting-intro-8-10",
+            "economics-basics-8-10",
+            "spreadsheet-8-10"
+          ]
+        },
+        {
+          "nodeKey": "board-exam-10",
+          "title": "Class 10 Board Exam Preparation",
+          "category": "Exams",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 600,
+          "prerequisites": [
+            "maths-8-10",
+            "science-8-10",
+            "english-8-10",
+            "social-science-8-10"
+          ]
+        },
+        {
+          "nodeKey": "stream-selection",
+          "title": "Choose Commerce",
+          "category": "Career Guidance",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 120,
+          "prerequisites": [
+            "board-exam-10",
+            "business-project-8-10"
+          ]
+        }
+      ],
+      "educationLevel": "SCHOOL_8_10"
+    },
+    "class-8-10-humanities": {
+      "faculty": "School",
+      "branch": "Class 8-10",
+      "targetRole": "Future Lawyer / Civil Servant / Journalist",
+      "courses": [
+        {
+          "nodeKey": "maths-8-10",
+          "title": "Mathematics",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 600,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "science-8-10",
+          "title": "Science",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 600,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "english-8-10",
+          "title": "English and Communication",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 360,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "social-science-8-10",
+          "title": "Social Science",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 360,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "computer-basics-8-10",
+          "title": "Computer Basics",
+          "category": "Skills",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 240,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "history-civics-8-10",
+          "title": "History, Civics and Constitution",
+          "category": "Humanities Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 420,
+          "prerequisites": [
+            "social-science-8-10"
+          ]
+        },
+        {
+          "nodeKey": "geography-8-10",
+          "title": "Geography and Environment",
+          "category": "Humanities Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 360,
+          "prerequisites": [
+            "social-science-8-10"
+          ]
+        },
+        {
+          "nodeKey": "current-affairs-8-10",
+          "title": "Current Affairs and General Knowledge",
+          "category": "Humanities Foundation",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 300,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "writing-8-10",
+          "title": "Essay and Creative Writing",
+          "category": "Communication",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360,
+          "prerequisites": [
+            "english-8-10"
+          ]
+        },
+        {
+          "nodeKey": "debate-8-10",
+          "title": "Debate and Public Speaking",
+          "category": "Communication",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300,
+          "prerequisites": [
+            "english-8-10",
+            "current-affairs-8-10"
+          ]
+        },
+        {
+          "nodeKey": "research-project-8-10",
+          "title": "Research Project (Local Issue Report)",
+          "category": "Project",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360,
+          "prerequisites": [
+            "history-civics-8-10",
+            "writing-8-10"
+          ]
+        },
+        {
+          "nodeKey": "board-exam-10",
+          "title": "Class 10 Board Exam Preparation",
+          "category": "Exams",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 600,
+          "prerequisites": [
+            "maths-8-10",
+            "science-8-10",
+            "english-8-10",
+            "social-science-8-10"
+          ]
+        },
+        {
+          "nodeKey": "stream-selection",
+          "title": "Choose Arts / Humanities",
+          "category": "Career Guidance",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 120,
+          "prerequisites": [
+            "board-exam-10",
+            "research-project-8-10"
+          ]
+        }
+      ],
+      "educationLevel": "SCHOOL_8_10"
+    },
+    "class-8-10-foundation": {
+      "faculty": "School",
+      "branch": "Class 8-10",
+      "targetRole": "Not Sure Yet: Explore Careers",
+      "courses": [
+        {
+          "nodeKey": "maths-8-10",
+          "title": "Mathematics",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 600,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "science-8-10",
+          "title": "Science",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 600,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "english-8-10",
+          "title": "English and Communication",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 360,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "social-science-8-10",
+          "title": "Social Science",
+          "category": "Core Subjects",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 360,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "computer-basics-8-10",
+          "title": "Computer Basics",
+          "category": "Skills",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 240,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "reasoning-olympiad",
+          "title": "Reasoning and Olympiad Practice",
+          "category": "Practice",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 360,
+          "prerequisites": [
+            "maths-8-10"
+          ]
+        },
+        {
+          "nodeKey": "science-project-8-10",
+          "title": "Science Project",
+          "category": "Project",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 300,
+          "prerequisites": [
+            "science-8-10"
+          ]
+        },
+        {
+          "nodeKey": "career-exploration-8-10",
+          "title": "Career Exploration (Doctor, Engineer, Coder, CA, Lawyer, Designer)",
+          "category": "Career Guidance",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 180,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "interest-check-8-10",
+          "title": "Interest and Strength Check",
+          "category": "Career Guidance",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 120,
+          "prerequisites": [
+            "career-exploration-8-10"
+          ]
+        },
+        {
+          "nodeKey": "board-exam-10",
+          "title": "Class 10 Board Exam Preparation",
+          "category": "Exams",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 600,
+          "prerequisites": [
+            "maths-8-10",
+            "science-8-10",
+            "english-8-10",
+            "social-science-8-10"
+          ]
+        },
+        {
+          "nodeKey": "stream-selection",
+          "title": "Choose Your Stream (Science / Commerce / Arts)",
+          "category": "Career Guidance",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 120,
+          "prerequisites": [
+            "board-exam-10",
+            "interest-check-8-10"
+          ]
+        }
+      ],
+      "educationLevel": "SCHOOL_8_10"
+    },
+    "class-11-12-science-pcm": {
+      "faculty": "School",
+      "branch": "Class 11-12 Science (PCM)",
+      "targetRole": "Engineering Entrance and Degree Choice",
+      "courses": [
+        {
+          "nodeKey": "physics-11-12",
+          "title": "Physics",
+          "category": "Core Subjects",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 900,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "chemistry-11-12",
+          "title": "Chemistry",
+          "category": "Core Subjects",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 900,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "maths-11-12",
+          "title": "Mathematics",
+          "category": "Core Subjects",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 900,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "board-exam-12-pcm",
+          "title": "Class 12 Board Exam Preparation",
+          "category": "Exams",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 600,
+          "prerequisites": [
+            "physics-11-12",
+            "chemistry-11-12",
+            "maths-11-12"
+          ]
+        },
+        {
+          "nodeKey": "entrance-prep-pcm",
+          "title": "JEE / State CET Preparation",
+          "category": "Entrance Exams",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 1200,
+          "prerequisites": [
+            "physics-11-12",
+            "chemistry-11-12",
+            "maths-11-12"
+          ]
+        },
+        {
+          "nodeKey": "mock-tests-pcm",
+          "title": "Mock Tests and Analysis",
+          "category": "Practice",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 600,
+          "prerequisites": [
+            "entrance-prep-pcm"
+          ]
+        },
+        {
+          "nodeKey": "degree-selection-pcm",
+          "title": "Choose Degree and College",
+          "category": "Career Guidance",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 120,
+          "prerequisites": [
+            "board-exam-12-pcm",
+            "mock-tests-pcm"
+          ]
+        }
+      ],
+      "educationLevel": "SCHOOL_11_12"
+    },
+    "class-11-12-science-pcb": {
+      "faculty": "School",
+      "branch": "Class 11-12 Science (PCB)",
+      "targetRole": "Future Doctor",
+      "courses": [
+        {
+          "nodeKey": "physics-11-12",
+          "title": "Physics",
+          "category": "Core Subjects",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 900,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "chemistry-11-12",
+          "title": "Chemistry",
+          "category": "Core Subjects",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 900,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "biology-11-12",
+          "title": "Biology (Botany and Zoology)",
+          "category": "Core Subjects",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 1080,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "board-exam-12-pcb",
+          "title": "Class 12 Board Exam Preparation",
+          "category": "Exams",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 600,
+          "prerequisites": [
+            "physics-11-12",
+            "chemistry-11-12",
+            "biology-11-12"
+          ]
+        },
+        {
+          "nodeKey": "neet-prep",
+          "title": "NEET Preparation",
+          "category": "Entrance Exams",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 1500,
+          "prerequisites": [
+            "physics-11-12",
+            "chemistry-11-12",
+            "biology-11-12"
+          ]
+        },
+        {
+          "nodeKey": "neet-mock-tests",
+          "title": "NEET Mock Tests and Analysis",
+          "category": "Practice",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 600,
+          "prerequisites": [
+            "neet-prep"
+          ]
+        },
+        {
+          "nodeKey": "medical-college-selection",
+          "title": "Choose Course and College (MBBS / BDS / BAMS / Nursing / Pharmacy)",
+          "category": "Career Guidance",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 120,
+          "prerequisites": [
+            "board-exam-12-pcb",
+            "neet-mock-tests"
+          ]
+        }
+      ],
+      "educationLevel": "SCHOOL_11_12"
+    },
+    "class-11-12-commerce": {
+      "faculty": "School",
+      "branch": "Class 11-12 Commerce",
+      "targetRole": "Commerce Degree Choice",
+      "courses": [
+        {
+          "nodeKey": "accountancy-11-12",
+          "title": "Accountancy",
+          "category": "Core Subjects",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 720,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "business-studies-11-12",
+          "title": "Business Studies",
+          "category": "Core Subjects",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 600,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "economics-11-12",
+          "title": "Economics",
+          "category": "Core Subjects",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 600,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "applied-maths-11-12",
+          "title": "Applied Mathematics",
+          "category": "Core Subjects",
+          "difficulty": "INTERMEDIATE",
+          "durationMinutes": 600,
+          "prerequisites": []
+        },
+        {
+          "nodeKey": "board-exam-12-commerce",
+          "title": "Class 12 Board Exam Preparation",
+          "category": "Exams",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 600,
+          "prerequisites": [
+            "accountancy-11-12",
+            "business-studies-11-12",
+            "economics-11-12"
+          ]
+        },
+        {
+          "nodeKey": "cuet-prep-commerce",
+          "title": "CUET / Entrance Preparation",
+          "category": "Entrance Exams",
+          "difficulty": "ADVANCED",
+          "durationMinutes": 900,
+          "prerequisites": [
+            "accountancy-11-12",
+            "economics-11-12",
+            "applied-maths-11-12"
+          ]
+        },
+        {
+          "nodeKey": "degree-selection-commerce",
+          "title": "Choose Degree (BCom / BBA / Economics / CA)",
+          "category": "Career Guidance",
+          "difficulty": "FOUNDATION",
+          "durationMinutes": 120,
+          "prerequisites": [
+            "board-exam-12-commerce",
+            "cuet-prep-commerce"
+          ]
+        }
+      ],
+      "educationLevel": "SCHOOL_11_12"
+    }
+  }
+}

@@ -1,9 +1,11 @@
 package com.launch.roadmapservice.service.impl;
 
 import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Locale;
-import java.util.Objects;
+import java.util.Set;
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -17,92 +19,65 @@ import com.launch.roadmapservice.exception.ResourceNotFoundException;
 import com.launch.roadmapservice.mapper.RoadmapMapper;
 import com.launch.roadmapservice.repository.RoadmapPhaseRepository;
 import com.launch.roadmapservice.repository.RoadmapRepository;
+import com.launch.roadmapservice.service.PersonalizedRoadmapPlanner;
+import com.launch.roadmapservice.service.PersonalizedRoadmapPlanner.PhasePlan;
+import com.launch.roadmapservice.service.PersonalizedRoadmapPlanner.Plan;
 import com.launch.roadmapservice.service.RoadmapService;
 
 @Service
 @Transactional
 public class RoadmapServiceImpl implements RoadmapService {
 
-    private static final List<String> SUPPORTED_FULL_STACKS =
-            List.of("java", "node", "python");
+    private static final List<String> SUPPORTED_FULL_STACKS = List.of("java", "node", "python");
 
     private final RoadmapRepository repo;
     private final RoadmapPhaseRepository phaseRepo;
     private final RoadmapMapper mapper;
+    private final PersonalizedRoadmapPlanner planner;
 
     public RoadmapServiceImpl(
             RoadmapRepository repo,
             RoadmapPhaseRepository phaseRepo,
-            RoadmapMapper mapper
-    ) {
+            RoadmapMapper mapper,
+            PersonalizedRoadmapPlanner planner) {
         this.repo = repo;
         this.phaseRepo = phaseRepo;
         this.mapper = mapper;
+        this.planner = planner;
     }
 
     @Override
     public RoadmapResponse create(RoadmapRequest request) {
-        Roadmap roadmap = mapper.toEntity(request);
-        roadmap = repo.save(roadmap);
-
-        List<RoadmapPhase> phases =
-                phaseRepo.findByRoadmapIdOrderByPhaseNumber(roadmap.getId());
-
-        return mapper.toResponse(roadmap, phases);
+        Roadmap roadmap = repo.save(mapper.toEntity(request));
+        return response(roadmap);
     }
 
     @Override
     @Transactional(readOnly = true)
     public RoadmapResponse get(Long id) {
-        Roadmap roadmap = repo.findById(id)
-                .orElseThrow(() -> new ResourceNotFoundException(
-                        "Roadmap not found with id: " + id
-                ));
-
-        List<RoadmapPhase> phases =
-                phaseRepo.findByRoadmapIdOrderByPhaseNumber(id);
-
-        return mapper.toResponse(roadmap, phases);
+        return response(repo.findById(id).orElseThrow(() ->
+                new ResourceNotFoundException("Roadmap not found with id: " + id)));
     }
 
     @Override
     @Transactional(readOnly = true)
     public List<RoadmapResponse> list() {
-        List<RoadmapResponse> responses = new ArrayList<>();
-
-        for (Roadmap roadmap : repo.findAll()) {
-            List<RoadmapPhase> phases =
-                    phaseRepo.findByRoadmapIdOrderByPhaseNumber(roadmap.getId());
-            responses.add(mapper.toResponse(roadmap, phases));
-        }
-
-        return responses;
+        return repo.findAll().stream().map(this::response).toList();
     }
 
     @Override
     public RoadmapResponse update(Long id, RoadmapRequest request) {
-        Roadmap roadmap = repo.findById(id)
-                .orElseThrow(() -> new ResourceNotFoundException(
-                        "Roadmap not found with id: " + id
-                ));
-
+        Roadmap roadmap = repo.findById(id).orElseThrow(() ->
+                new ResourceNotFoundException("Roadmap not found with id: " + id));
         mapper.update(roadmap, request);
-        roadmap = repo.save(roadmap);
-
-        List<RoadmapPhase> phases =
-                phaseRepo.findByRoadmapIdOrderByPhaseNumber(id);
-
-        return mapper.toResponse(roadmap, phases);
+        return response(repo.save(roadmap));
     }
 
     @Override
     public void delete(Long id) {
         if (!repo.existsById(id)) {
-            throw new ResourceNotFoundException(
-                    "Roadmap not found with id: " + id
-            );
+            throw new ResourceNotFoundException("Roadmap not found with id: " + id);
         }
-
         phaseRepo.deleteByRoadmapId(id);
         repo.deleteById(id);
     }
@@ -110,45 +85,41 @@ public class RoadmapServiceImpl implements RoadmapService {
     @Override
     @Transactional(readOnly = true)
     public RoadmapResponse getByStudent(Long studentId) {
-        Roadmap roadmap = repo.findByStudentId(studentId)
-                .orElseThrow(() -> new ResourceNotFoundException(
-                        "Roadmap not found for studentId: " + studentId
-                ));
-
-        List<RoadmapPhase> phases =
-                phaseRepo.findByRoadmapIdOrderByPhaseNumber(roadmap.getId());
-
-        return mapper.toResponse(roadmap, phases);
+        return response(repo.findByStudentId(studentId).orElseThrow(() ->
+                new ResourceNotFoundException("Roadmap not found for studentId: " + studentId)));
     }
 
     @Override
-    public RoadmapResponse generate(
-            Long studentId,
-            GenerateRoadmapRequest request
-    ) {
+    public RoadmapResponse generate(Long studentId, GenerateRoadmapRequest request) {
         validateGenerateRequest(studentId, request);
+        Plan plan = planner.plan(request);
 
-        Roadmap roadmap = repo.findByStudentId(studentId)
-                .orElseGet(() -> createNewRoadmap(studentId));
-
-        roadmap.setTargetRole(safeTargetRole(request));
+        Roadmap roadmap = repo.findByStudentId(studentId).orElseGet(() -> createNewRoadmap(studentId));
+        roadmap.setRoadmapKey(plan.roadmapKey());
+        roadmap.setTargetRole(plan.targetRole());
         roadmap.setStack(safeStack(request));
         roadmap.setLabel(buildLabel(request));
         roadmap.setStatus("ACTIVE");
-
-        Long currentVersion = roadmap.getVersion();
-        roadmap.setVersion(currentVersion == null ? 1L : currentVersion + 1L);
+        roadmap.setCurrentSkills(plan.currentSkills());
+        roadmap.setMissingSkills(plan.missingSkills());
+        roadmap.setProjects(plan.projects());
+        roadmap.setVersion(roadmap.getVersion() == null ? 1L : roadmap.getVersion() + 1L);
         roadmap = repo.save(roadmap);
 
-        phaseRepo.deleteByRoadmapId(roadmap.getId());
+        mergeAndSavePhases(roadmap.getId(), plan.phases());
+        return response(roadmap);
+    }
 
-        List<RoadmapPhase> phases = buildPhases(roadmap.getId(), request);
-        phaseRepo.saveAll(phases);
+    @Override
+    public RoadmapResponse activate(Long id) {
+        Roadmap roadmap = repo.findById(id).orElseThrow(() ->
+                new ResourceNotFoundException("Roadmap not found with id: " + id));
+        roadmap.setStatus("ACTIVE");
+        return response(repo.save(roadmap));
+    }
 
-        List<RoadmapPhase> savedPhases =
-                phaseRepo.findByRoadmapIdOrderByPhaseNumber(roadmap.getId());
-
-        return mapper.toResponse(roadmap, savedPhases);
+    private RoadmapResponse response(Roadmap roadmap) {
+        return mapper.toResponse(roadmap, phaseRepo.findByRoadmapIdOrderByPhaseNumber(roadmap.getId()));
     }
 
     private Roadmap createNewRoadmap(Long studentId) {
@@ -159,430 +130,162 @@ public class RoadmapServiceImpl implements RoadmapService {
         return roadmap;
     }
 
-    private void validateGenerateRequest(
-            Long studentId,
-            GenerateRoadmapRequest request
-    ) {
+    private void mergeAndSavePhases(Long roadmapId, List<PhasePlan> phasePlans) {
+        List<RoadmapPhase> existing = phaseRepo.findByRoadmapIdOrderByPhaseNumber(roadmapId);
+        Set<Long> reusedIds = new HashSet<>();
+        List<RoadmapPhase> next = new ArrayList<>();
+
+        for (PhasePlan phasePlan : phasePlans) {
+            RoadmapPhase phase = createPhase(roadmapId, phasePlan);
+            RoadmapPhase compatible = bestCompatible(existing, reusedIds, phase);
+            if (compatible != null) {
+                phase.setId(compatible.getId());
+                phase.setProgress(safeProgress(compatible.getProgress()));
+                phase.setStatus(statusFor(compatible.getStatus(), phase.getProgress(), phasePlan.phaseNumber()));
+                reusedIds.add(compatible.getId());
+            }
+            next.add(phase);
+        }
+
+        List<RoadmapPhase> obsolete = existing.stream()
+                .filter(phase -> phase.getId() != null && !reusedIds.contains(phase.getId()))
+                .toList();
+        if (!obsolete.isEmpty()) {
+            phaseRepo.deleteAll(obsolete);
+            phaseRepo.flush();
+        }
+        phaseRepo.saveAll(next);
+        phaseRepo.flush();
+    }
+
+    private RoadmapPhase bestCompatible(List<RoadmapPhase> existing, Set<Long> used, RoadmapPhase candidate) {
+        RoadmapPhase best = null;
+        double bestScore = 0.0;
+        for (RoadmapPhase old : existing) {
+            if (old.getId() == null || used.contains(old.getId())) {
+                continue;
+            }
+            double score = similarity(old.getSkills(), candidate.getSkills());
+            boolean sameTitle = normalize(old.getTitle()).equals(normalize(candidate.getTitle()));
+            boolean samePosition = old.getPhaseNumber() != null
+                    && old.getPhaseNumber().equals(candidate.getPhaseNumber());
+            if ((sameTitle || samePosition) && score >= 0.60 && score > bestScore) {
+                best = old;
+                bestScore = score;
+            }
+        }
+        return best;
+    }
+
+    private double similarity(List<String> left, List<String> right) {
+        Set<String> a = normalizedSet(left);
+        Set<String> b = normalizedSet(right);
+        if (a.isEmpty() && b.isEmpty()) {
+            return 1.0;
+        }
+        Set<String> union = new HashSet<>(a);
+        union.addAll(b);
+        Set<String> intersection = new HashSet<>(a);
+        intersection.retainAll(b);
+        return union.isEmpty() ? 0.0 : (double) intersection.size() / union.size();
+    }
+
+    private Set<String> normalizedSet(List<String> values) {
+        Set<String> normalized = new LinkedHashSet<>();
+        if (values != null) {
+            values.stream().map(this::normalize).filter(value -> !value.isBlank()).forEach(normalized::add);
+        }
+        return normalized;
+    }
+
+    private RoadmapPhase createPhase(Long roadmapId, PhasePlan plan) {
+        RoadmapPhase phase = new RoadmapPhase();
+        phase.setRoadmapId(roadmapId);
+        phase.setPhaseNumber(plan.phaseNumber());
+        phase.setTitle(plan.title());
+        phase.setStatus(plan.phaseNumber() == 1 ? "IN_PROGRESS" : "PLANNED");
+        phase.setProgress(0);
+        phase.setSkills(new ArrayList<>(plan.skills()));
+        return phase;
+    }
+
+    private String statusFor(String previous, int progress, int phaseNumber) {
+        if (progress >= 100) {
+            return "COMPLETED";
+        }
+        if (progress > 0 || "IN_PROGRESS".equalsIgnoreCase(previous)) {
+            return "IN_PROGRESS";
+        }
+        return phaseNumber == 1 ? "IN_PROGRESS" : "PLANNED";
+    }
+
+    private int safeProgress(Integer value) {
+        return value == null ? 0 : Math.max(0, Math.min(100, value));
+    }
+
+    private void validateGenerateRequest(Long studentId, GenerateRoadmapRequest request) {
         if (studentId == null) {
             throw new IllegalArgumentException("studentId is required");
         }
-
         if (request == null) {
-            throw new IllegalArgumentException(
-                    "GenerateRoadmapRequest is required"
-            );
+            throw new IllegalArgumentException("GenerateRoadmapRequest is required");
         }
-
-        if (blank(request.getTargetRole())) {
+        String targetRole = firstNonBlank(request.getTargetRole(), request.getLearningGoal());
+        if (targetRole.isBlank()) {
             throw new IllegalArgumentException("targetRole is required");
         }
+        request.setTargetRole(targetRole);
 
-        if (requiresFullStackChoice(request.getTargetRole())) {
+        if (requiresFullStackChoice(targetRole)) {
             String stack = safeStack(request);
-
             if (stack.isBlank()) {
-                throw new IllegalArgumentException(
-                        "Technology stack is required for "
-                                + request.getTargetRole().trim()
-                );
+                throw new IllegalArgumentException("Technology stack is required for " + targetRole);
             }
-
             if (!SUPPORTED_FULL_STACKS.contains(stack)) {
-                throw new IllegalArgumentException(
-                        "Unsupported technology stack: " + stack
-                                + ". Supported values: "
-                                + String.join(", ", SUPPORTED_FULL_STACKS)
-                );
+                throw new IllegalArgumentException("Unsupported technology stack: " + stack
+                        + ". Supported values: " + String.join(", ", SUPPORTED_FULL_STACKS));
             }
         }
     }
 
     private boolean requiresFullStackChoice(String targetRole) {
-        if (blank(targetRole)) {
-            return false;
-        }
-
-        String role = targetRole.trim().toLowerCase(Locale.ROOT);
-        return role.equals("full stack engineer")
-                || role.equals("full stack developer");
+        String role = normalize(targetRole);
+        return role.equals("fullstackengineer") || role.equals("fullstackdeveloper");
     }
 
     private String buildLabel(GenerateRoadmapRequest request) {
-        List<String> labelParts = new ArrayList<>();
-        addIfPresent(labelParts, request.getFaculty());
-
-        String degreeOrBranch = !blank(request.getBranch())
-                ? request.getBranch()
-                : request.getDegree();
-        addIfPresent(labelParts, degreeOrBranch);
-
-        return labelParts.isEmpty()
-                ? "Career Roadmap"
-                : String.join(" · ", labelParts);
+        LinkedHashSet<String> parts = new LinkedHashSet<>();
+        addIfPresent(parts, request.getEducationLevel());
+        addIfPresent(parts, firstNonBlank(request.getDiscipline(), request.getFaculty()));
+        addIfPresent(parts, request.getDegree());
+        addIfPresent(parts, firstNonBlank(request.getBranch(), request.getSpecialization(), request.getFocus()));
+        return parts.isEmpty() ? "Career Roadmap" : String.join(" · ", parts);
     }
 
-    private void addIfPresent(List<String> values, String value) {
-        if (!blank(value)) {
+    private void addIfPresent(Set<String> values, String value) {
+        if (value != null && !value.isBlank()) {
             values.add(value.trim());
         }
     }
 
-    private boolean blank(String value) {
-        return value == null || value.isBlank();
-    }
-
-    private String safeTargetRole(GenerateRoadmapRequest request) {
-        if (request == null || blank(request.getTargetRole())) {
-            return "Career";
-        }
-
-        return request.getTargetRole().trim();
-    }
-
     private String safeStack(GenerateRoadmapRequest request) {
-        if (request == null || blank(request.getStack())) {
-            return "";
-        }
-
-        return request.getStack().trim().toLowerCase(Locale.ROOT);
+        return request == null || request.getStack() == null
+                ? ""
+                : request.getStack().trim().toLowerCase(Locale.ROOT);
     }
 
-    private List<RoadmapPhase> buildPhases(
-            Long roadmapId,
-            GenerateRoadmapRequest request
-    ) {
-        List<String> foundation = List.of(
-                "Quantitative Aptitude",
-                "Logical Reasoning",
-                "Verbal Ability",
-                "Communication Skills",
-                "Resume and Interview Readiness"
-        );
-
-        List<String> placement = List.of(
-                "Portfolio Project",
-                "Technical Interview",
-                "Managerial Interview",
-                "HR Interview"
-        );
-
-        List<RoadmapPhase> phases = new ArrayList<>();
-        phases.add(createPhase(
-                roadmapId,
-                1,
-                "Placement Foundation",
-                foundation,
-                0
-        ));
-        phases.add(createPhase(
-                roadmapId,
-                2,
-                domainTitle(request),
-                domainSkills(request),
-                0
-        ));
-        phases.add(createPhase(
-                roadmapId,
-                3,
-                specializationTitle(request),
-                specializationSkills(request),
-                0
-        ));
-        phases.add(createPhase(
-                roadmapId,
-                4,
-                "Projects, Interview and Placement",
-                placement,
-                0
-        ));
-
-        return phases;
-    }
-
-    private RoadmapPhase createPhase(
-            Long roadmapId,
-            int phaseNumber,
-            String title,
-            List<String> skills,
-            int progress
-    ) {
-        RoadmapPhase phase = new RoadmapPhase();
-        phase.setRoadmapId(roadmapId);
-        phase.setPhaseNumber(phaseNumber);
-        phase.setTitle(title);
-        phase.setStatus(phaseNumber == 1 ? "IN_PROGRESS" : "PLANNED");
-        phase.setProgress(progress);
-        phase.setSkills(
-                skills == null
-                        ? new ArrayList<>()
-                        : new ArrayList<>(skills)
-        );
-        return phase;
-    }
-
-    private String domainTitle(GenerateRoadmapRequest request) {
-        String domain;
-
-        if (!blank(request.getBranch())) {
-            domain = request.getBranch();
-        } else if (!blank(request.getDegree())) {
-            domain = request.getDegree();
-        } else if (!blank(request.getFaculty())) {
-            domain = request.getFaculty();
-        } else {
-            domain = "Career";
-        }
-
-        return domain.trim() + " Domain Foundation";
-    }
-
-    private List<String> domainSkills(GenerateRoadmapRequest request) {
-        String text = String.join(
-                        " ",
-                        Objects.toString(request.getFaculty(), ""),
-                        Objects.toString(request.getDegree(), ""),
-                        Objects.toString(request.getBranch(), ""),
-                        Objects.toString(request.getTargetRole(), "")
-                )
-                .toLowerCase(Locale.ROOT);
-
-        if (text.contains("electronics") || text.contains("vlsi")) {
-            return List.of(
-                    "Digital Electronics",
-                    "Communication Systems",
-                    "Embedded Systems",
-                    "Microcontrollers",
-                    "Semiconductor Fundamentals"
-            );
-        }
-
-        if (text.contains("computer")
-                || text.contains("software")
-                || text.contains("developer")
-                || text.contains("full stack")
-                || text.contains("information technology")
-                || text.contains("cse")) {
-            return List.of(
-                    "Programming Fundamentals",
-                    "Data Structures and Algorithms",
-                    "Databases",
-                    "Computer Networks",
-                    "Operating Systems"
-            );
-        }
-
-        if (text.contains("mba")
-                || text.contains("business")
-                || text.contains("management")) {
-            return List.of(
-                    "Business Communication",
-                    "Excel and Analytics",
-                    "Financial Fundamentals",
-                    "Marketing Fundamentals",
-                    "Strategy"
-            );
-        }
-
-        if (text.contains("commerce")
-                || text.contains("bcom")
-                || text.contains("accounting")) {
-            return List.of(
-                    "Accounting Fundamentals",
-                    "Business Economics",
-                    "Taxation Fundamentals",
-                    "Excel",
-                    "Financial Reporting"
-            );
-        }
-
-        return List.of(
-                "Domain Fundamentals",
-                "Analytical Skills",
-                "Communication",
-                "Digital Tools",
-                "Industry Fundamentals"
-        );
-    }
-
-    private String specializationTitle(GenerateRoadmapRequest request) {
-        String targetRole = safeTargetRole(request);
-
-        if (!requiresFullStackChoice(targetRole)) {
-            return targetRole + " Specialization";
-        }
-
-        String stack = safeStack(request);
-
-        if (stack.equals("java")) {
-            return "Java Full Stack Specialization";
-        }
-        if (stack.equals("node")) {
-            return "Node.js Full Stack Specialization";
-        }
-        if (stack.equals("python")) {
-            return "Python Full Stack Specialization";
-        }
-
-        return targetRole + " Specialization";
-    }
-
-    private List<String> specializationSkills(
-            GenerateRoadmapRequest request
-    ) {
-        String targetRole = safeTargetRole(request);
-        String role = targetRole.toLowerCase(Locale.ROOT);
-
-        if (requiresFullStackChoice(targetRole)) {
-            String stack = safeStack(request);
-
-            if (stack.equals("java")) {
-                return javaFullStackSkills();
+    private String firstNonBlank(String... values) {
+        if (values != null) {
+            for (String value : values) {
+                if (value != null && !value.isBlank()) {
+                    return value.trim();
+                }
             }
-            if (stack.equals("node")) {
-                return nodeFullStackSkills();
-            }
-            if (stack.equals("python")) {
-                return pythonFullStackSkills();
-            }
-
-            throw new IllegalArgumentException(
-                    "Technology stack is required for " + targetRole
-            );
         }
-
-        if (role.contains("vlsi")) {
-            return List.of(
-                    "CMOS Design",
-                    "Verilog HDL",
-                    "Digital IC Design",
-                    "FPGA Fundamentals",
-                    "VLSI Verification"
-            );
-        }
-
-        if (role.contains("software")
-                || role.contains("developer")
-                || role.contains("java")) {
-            return List.of(
-                    "Java",
-                    "Spring Boot",
-                    "REST APIs",
-                    "SQL",
-                    "System Design"
-            );
-        }
-
-        if (role.contains("financial") || role.contains("finance")) {
-            return List.of(
-                    "Financial Modeling",
-                    "Valuation",
-                    "Corporate Finance",
-                    "Financial Analysis",
-                    "Power BI"
-            );
-        }
-
-        if (role.contains("data analyst")
-                || role.contains("business analyst")) {
-            return List.of(
-                    "Advanced Excel",
-                    "SQL",
-                    "Power BI",
-                    "Data Visualization",
-                    "Business Analysis"
-            );
-        }
-
-        return List.of(
-                targetRole + " Fundamentals",
-                targetRole + " Tools",
-                "Applied Project",
-                "Case Study",
-                "Interview Preparation"
-        );
+        return "";
     }
 
-    private List<String> javaFullStackSkills() {
-        return List.of(
-                "Java Fundamentals",
-                "Object-Oriented Programming in Java",
-                "Collections and Generics",
-                "Exception Handling",
-                "Streams and Lambdas",
-                "Spring Boot Fundamentals",
-                "REST APIs with Spring Boot",
-                "Spring Data JPA",
-                "PostgreSQL",
-                "Validation and Error Handling",
-                "Spring Security and JWT",
-                "JUnit and Mockito",
-                "HTML and CSS",
-                "Modern JavaScript",
-                "React Fundamentals",
-                "React Components and Props",
-                "State and Hooks",
-                "React Router",
-                "Forms and Validation",
-                "Calling REST APIs from React",
-                "Responsive UI"
-        );
-    }
-
-    private List<String> nodeFullStackSkills() {
-        return List.of(
-                "Modern JavaScript",
-                "TypeScript Fundamentals",
-                "Node.js Fundamentals",
-                "Express.js",
-                "REST APIs with Node.js",
-                "Authentication and JWT",
-                "SQL and PostgreSQL",
-                "MongoDB Fundamentals",
-                "Testing with Jest",
-                "HTML and CSS",
-                "React Fundamentals",
-                "React Components and Props",
-                "State and Hooks",
-                "React Router",
-                "Calling REST APIs from React",
-                "Responsive UI"
-        );
-    }
-
-    private List<String> pythonFullStackSkills() {
-        return List.of(
-                "Python Fundamentals",
-                "Object-Oriented Programming in Python",
-                "Django Fundamentals",
-                "Django REST Framework",
-                "REST API Design",
-                "Authentication and JWT",
-                "SQL and PostgreSQL",
-                "Django ORM",
-                "Testing with Pytest",
-                "HTML and CSS",
-                "Modern JavaScript",
-                "React Fundamentals",
-                "React Components and Props",
-                "State and Hooks",
-                "React Router",
-                "Calling REST APIs from React"
-        );
-    }
-
-    @Override
-    public RoadmapResponse activate(Long id) {
-        Roadmap roadmap = repo.findById(id)
-                .orElseThrow(() -> new ResourceNotFoundException(
-                        "Roadmap not found with id: " + id
-                ));
-
-        roadmap.setStatus("ACTIVE");
-        roadmap = repo.save(roadmap);
-
-        List<RoadmapPhase> phases =
-                phaseRepo.findByRoadmapIdOrderByPhaseNumber(roadmap.getId());
-
-        return mapper.toResponse(roadmap, phases);
+    private String normalize(String value) {
+        return value == null ? "" : value.toLowerCase(Locale.ROOT).replaceAll("[^a-z0-9]+", "");
     }
 }

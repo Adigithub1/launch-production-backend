@@ -125,6 +125,7 @@ public class RoadmapMapper {
 		response.setStudentId(roadmap.getStudentId());
 
 		response.setVersion(roadmap.getVersion());
+		response.setRoadmapKey(roadmap.getRoadmapKey());
 
 		response.setTargetRole(roadmap.getTargetRole());
 
@@ -137,13 +138,15 @@ public class RoadmapMapper {
 
 		response.setOverallProgress(overallProgress);
 
-		response.setCurrentSkills(new ArrayList<>());
+		response.setCurrentSkills(copy(roadmap.getCurrentSkills()));
 
-		response.setMissingSkills(allSkills);
+		List<String> persistedMissing = copy(roadmap.getMissingSkills());
+		response.setMissingSkills(persistedMissing.isEmpty() ? allSkills : persistedMissing);
 
 		response.setPhases(phaseResponses);
 
-		response.setProjects(defaultProjects(roadmap.getTargetRole()));
+		List<String> persistedProjects = copy(roadmap.getProjects());
+		response.setProjects(persistedProjects.isEmpty() ? defaultProjects(roadmap.getTargetRole()) : persistedProjects);
 
 		return response;
 	}
@@ -158,5 +161,9 @@ public class RoadmapMapper {
 		}
 
 		return List.of(safeRole + " Starter Project", safeRole + " Portfolio Project", "Capstone for " + safeRole);
+	}
+
+	private List<String> copy(List<String> values) {
+		return values == null ? new ArrayList<>() : new ArrayList<>(values);
 	}
 }
