@@ -30,6 +30,7 @@ public class StudentProfileMapper {
         entity.setSkills(request.getSkills());
         entity.setInterests(request.getInterests());
         entity.setResumeKey(request.getResumeKey());
+        entity.setDeviceAccess(deviceAccess(request.getDeviceAccess()));
 
         return entity;
     }
@@ -54,6 +55,26 @@ public class StudentProfileMapper {
         entity.setSkills(request.getSkills());
         entity.setInterests(request.getInterests());
         entity.setResumeKey(request.getResumeKey());
+
+        // Only overwrite when the client sends it, so older profile screens do not clear it.
+        if (request.getDeviceAccess() != null) {
+            entity.setDeviceAccess(deviceAccess(request.getDeviceAccess()));
+        }
+    }
+
+    private static final java.util.Set<String> DEVICE_ACCESS =
+            java.util.Set.of("LAPTOP", "MOBILE_ONLY", "SHARED_COMPUTER", "OFFLINE");
+
+    private String deviceAccess(String value) {
+        if (value == null || value.isBlank()) {
+            return null;
+        }
+        String normalized = value.trim().toUpperCase(java.util.Locale.ROOT).replace('-', '_').replace(' ', '_');
+        if (!DEVICE_ACCESS.contains(normalized)) {
+            throw new IllegalArgumentException(
+                    "deviceAccess must be one of LAPTOP, MOBILE_ONLY, SHARED_COMPUTER, OFFLINE");
+        }
+        return normalized;
     }
 
     public StudentProfileResponse toResponse(StudentProfile entity) {
@@ -78,6 +99,7 @@ public class StudentProfileMapper {
         response.setSkills(entity.getSkills());
         response.setInterests(entity.getInterests());
         response.setResumeKey(entity.getResumeKey());
+        response.setDeviceAccess(entity.getDeviceAccess());
 
         response.setProfileCompletion(
                 calculateProfileCompletion(entity)

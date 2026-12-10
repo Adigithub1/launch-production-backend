@@ -60,6 +60,9 @@ public class StudentProfile {
 
 	private String resumeKey;
 
+	@Column(name = "device_access", length = 30)
+	private String deviceAccess;
+
 	private Instant createdAt;
 
 	private Instant updatedAt;
@@ -185,6 +188,15 @@ public class StudentProfile {
 
 	public void setInterests(String interests) {
 		this.interests = interests;
+	}
+
+	/** LAPTOP, MOBILE_ONLY, SHARED_COMPUTER or OFFLINE. Used to suggest how projects are submitted. */
+	public String getDeviceAccess() {
+		return deviceAccess;
+	}
+
+	public void setDeviceAccess(String deviceAccess) {
+		this.deviceAccess = deviceAccess;
 	}
 
 	public String getResumeKey() {

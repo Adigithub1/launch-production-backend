@@ -47,6 +47,7 @@ public class ProjectExperienceService {
     @Transactional
     public WorkspaceResponse start(Long studentId, String roadmapKey, String nodeKey) {
         Project project = requireProject(studentId, roadmapKey, nodeKey);
+        ProjectSyncService.requireUnlocked(project);
         ProjectWorkspace workspace = workspace(project);
         if ("NOT_STARTED".equals(workspace.getStatus())) workspace.setStatus("BUILDING");
         if ("NOT_STARTED".equals(project.getStatus())) project.setStatus("BUILDING");
@@ -57,6 +58,7 @@ public class ProjectExperienceService {
     @Transactional
     public WorkspaceResponse update(Long studentId, String roadmapKey, String nodeKey, WorkspaceUpdate request) {
         Project project = requireProject(studentId, roadmapKey, nodeKey);
+        ProjectSyncService.requireUnlocked(project);
         ProjectWorkspace workspace = workspace(project);
         Set<String> completed = new LinkedHashSet<>();
         Set<String> milestonesBefore = new LinkedHashSet<>(completed(workspace));
@@ -88,6 +90,7 @@ public class ProjectExperienceService {
         if (request == null) throw new IllegalArgumentException("Submission evidence is required");
         validator.requireValidUrls(request);
         Project project = requireProject(studentId, roadmapKey, nodeKey);
+        ProjectSyncService.requireUnlocked(project);
         ProjectWorkspace workspace = workspace(project);
 
         workspace.setRepositoryUrl(clean(request.repositoryUrl(), 1000));
@@ -99,6 +102,12 @@ public class ProjectExperienceService {
         workspace.setExplanation(clean(request.explanation(), 12000));
         workspace.setAiUseDisclosure(clean(request.aiUseDisclosure(), 12000));
         workspace.setSecretCheckConfirmed(Boolean.TRUE.equals(request.secretCheckConfirmed()));
+        workspace.setSubmissionMode(validator.mode(request));
+        workspace.setPhotoUrls(request.photoUrls() == null ? null
+                : clean(String.join("\n", request.photoUrls().stream()
+                        .filter(url -> url != null && !url.isBlank()).map(String::trim).toList()), 12000));
+        workspace.setAudioUrl(clean(request.audioUrl(), 1000));
+        workspace.setCodeText(clean(request.codeText(), 20000));
         workspace.setSubmissionVersion((workspace.getSubmissionVersion() == null ? 0 : workspace.getSubmissionVersion()) + 1);
         workspace.setSubmittedAt(Instant.now());
         workspace.setStatus("SUBMITTED");
@@ -148,21 +157,30 @@ public class ProjectExperienceService {
     private WorkspaceResponse response(Project project, ProjectWorkspace workspace) {
         Set<String> completed = completed(workspace);
         List<Milestone> milestones = milestones(project, completed);
+        List<String> photos = photoList(workspace.getPhotoUrls());
         SubmissionRequest evidence = new SubmissionRequest(workspace.getRepositoryUrl(), workspace.getPrivateRepository(),
                 workspace.getCommitReference(), workspace.getDemoEvidence(), workspace.getReadmeEvidence(),
                 workspace.getTestsSummary(), workspace.getExplanation(), workspace.getAiUseDisclosure(),
-                workspace.getSecretCheckConfirmed());
+                workspace.getSecretCheckConfirmed(), workspace.getSubmissionMode(), photos,
+                workspace.getAudioUrl(), workspace.getCodeText());
         List<ReviewCriterion> criteria = workspace.getSubmissionVersion() != null && workspace.getSubmissionVersion() > 0
                 ? validator.validate(evidence) : List.of();
         Submission submission = new Submission(workspace.getRepositoryUrl(), Boolean.TRUE.equals(workspace.getPrivateRepository()),
                 workspace.getCommitReference(), workspace.getDemoEvidence(), workspace.getReadmeEvidence(),
                 workspace.getTestsSummary(), workspace.getExplanation(), workspace.getAiUseDisclosure(),
                 Boolean.TRUE.equals(workspace.getSecretCheckConfirmed()), workspace.getSubmissionVersion(),
-                workspace.getSubmittedAt(), workspace.getReviewedAt(), criteria);
+                workspace.getSubmittedAt(), workspace.getReviewedAt(), criteria,
+                workspace.getSubmissionMode() == null ? ProjectEvidenceValidator.LAPTOP_REPO : workspace.getSubmissionMode(),
+                photos, workspace.getAudioUrl(), workspace.getCodeText());
         return new WorkspaceResponse(project.getId(), project.getStudentId(), project.getRoadmapKey(), project.getNodeKey(),
                 project.getTitle(), project.getTargetRole(), project.getLevel(), workspace.getStatus(),
                 value(project.getProgress()), Boolean.TRUE.equals(workspace.getSetupPassed()), workspace.getNotes(),
                 workspace.getLastVisitedTask(), overview(project), milestones, submission, workspace.getReviewFeedback());
+    }
+
+    private List<String> photoList(String stored) {
+        if (stored == null || stored.isBlank()) return List.of();
+        return java.util.Arrays.stream(stored.split("\n")).map(String::trim).filter(value -> !value.isEmpty()).toList();
     }
 
     private Overview overview(Project project) {
@@ -171,8 +189,10 @@ public class ProjectExperienceService {
                 "Build a working " + title + " that demonstrates a real problem, a reproducible result, and decisions you can explain.",
                 "Hiring teams and reviewers evaluating readiness for " + value(project.getTargetRole(), "the selected role"),
                 value(project.getStream(), "Use the tools named in your roadmap and document exact versions."),
-                List.of("Complete the linked foundation topic", "Be able to run the required tools locally", "Create a source-control repository"),
-                List.of("8 GB RAM recommended", "Stable connection for resources and submission", "A local editor, Git, and the roadmap toolchain"),
+                List.of("Complete the linked roadmap topics in Learning", "Choose how you will submit: laptop, phone, photo, voice or report"),
+                List.of("Laptop or shared/lab computer: submit a repository",
+                        "Phone only: write and run code in the mobile editor, or upload screenshots",
+                        "No device: upload a photo of handwritten work, a voice explanation, or a written report"),
                 "6-10 focused hours", List.of("Working source", "README with setup and decisions", "Tests or reproducible checks",
                         "Demo evidence", "Short explanation and AI-use disclosure"),
                 "Before sharing, remove secrets and personal data. You may use a private repository; only declared evidence is stored.");

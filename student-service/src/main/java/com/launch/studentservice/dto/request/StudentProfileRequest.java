@@ -35,6 +35,8 @@ public class StudentProfileRequest {
     private String interests;
 
     private String resumeKey;
+
+    private String deviceAccess;
     private String stack;
 
 	public Long getUserId() {
@@ -139,6 +141,15 @@ public class StudentProfileRequest {
 
 	public void setInterests(String interests) {
 		this.interests = interests;
+	}
+
+	/** LAPTOP, MOBILE_ONLY, SHARED_COMPUTER or OFFLINE. Used to suggest how projects are submitted. */
+	public String getDeviceAccess() {
+		return deviceAccess;
+	}
+
+	public void setDeviceAccess(String deviceAccess) {
+		this.deviceAccess = deviceAccess;
 	}
 
 	public String getResumeKey() {

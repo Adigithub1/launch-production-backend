@@ -57,6 +57,14 @@ public class ProjectWorkspace {
     private Boolean secretCheckConfirmed;
     @Column(name = "review_feedback", columnDefinition = "TEXT")
     private String reviewFeedback;
+    @Column(name = "submission_mode", length = 30)
+    private String submissionMode;
+    @Column(name = "photo_urls", columnDefinition = "TEXT")
+    private String photoUrls;
+    @Column(name = "audio_url", length = 1000)
+    private String audioUrl;
+    @Column(name = "code_text", columnDefinition = "TEXT")
+    private String codeText;
     @Column(name = "submission_version", nullable = false)
     private Integer submissionVersion;
     private Instant submittedAt;
@@ -120,6 +128,14 @@ public class ProjectWorkspace {
     public void setSubmittedAt(Instant submittedAt) { this.submittedAt = submittedAt; }
     public Instant getReviewedAt() { return reviewedAt; }
     public void setReviewedAt(Instant reviewedAt) { this.reviewedAt = reviewedAt; }
+    public String getSubmissionMode() { return submissionMode; }
+    public void setSubmissionMode(String submissionMode) { this.submissionMode = submissionMode; }
+    public String getPhotoUrls() { return photoUrls; }
+    public void setPhotoUrls(String photoUrls) { this.photoUrls = photoUrls; }
+    public String getAudioUrl() { return audioUrl; }
+    public void setAudioUrl(String audioUrl) { this.audioUrl = audioUrl; }
+    public String getCodeText() { return codeText; }
+    public void setCodeText(String codeText) { this.codeText = codeText; }
     public Instant getCreatedAt() { return createdAt; }
     public Instant getUpdatedAt() { return updatedAt; }
 }

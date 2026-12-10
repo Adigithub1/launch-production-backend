@@ -43,6 +43,8 @@ public class StudentProfileResponse {
 
     private String resumeKey;
 
+    private String deviceAccess;
+
     private Integer profileCompletion;
 
     private Instant createdAt;
@@ -159,6 +161,15 @@ public class StudentProfileResponse {
 
 	public void setInterests(String interests) {
 		this.interests = interests;
+	}
+
+	/** LAPTOP, MOBILE_ONLY, SHARED_COMPUTER or OFFLINE. Used to suggest how projects are submitted. */
+	public String getDeviceAccess() {
+		return deviceAccess;
+	}
+
+	public void setDeviceAccess(String deviceAccess) {
+		this.deviceAccess = deviceAccess;
 	}
 
 	public String getResumeKey() {
