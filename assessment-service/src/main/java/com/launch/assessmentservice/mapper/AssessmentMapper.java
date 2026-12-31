@@ -22,7 +22,7 @@ public class AssessmentMapper {
 	}
 
 	public AssessmentResponse toResponse(Assessment x) {
-		return AssessmentResponse.builder().id(x.getId()).title(x.getTitle()).roundType(x.getRoundType())
+		return AssessmentResponse.builder().id(x.getId() == null ? null : String.valueOf(x.getId())).title(x.getTitle()).roundType(x.getRoundType())
 				.durationMinutes(x.getDurationMinutes()).passScore(x.getPassScore()).status(x.getStatus()).build();
 	}
 }

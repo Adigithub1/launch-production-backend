@@ -20,7 +20,7 @@ public class PlatformSettingMapper {
 	}
 
 	public PlatformSettingResponse toResponse(PlatformSetting x) {
-		return PlatformSettingResponse.builder().id(x.getId()).settingKey(x.getSettingKey())
+		return PlatformSettingResponse.builder().id(x.getId() == null ? null : String.valueOf(x.getId())).settingKey(x.getSettingKey())
 				.settingValue(x.getSettingValue()).updatedBy(x.getUpdatedBy()).build();
 	}
 }

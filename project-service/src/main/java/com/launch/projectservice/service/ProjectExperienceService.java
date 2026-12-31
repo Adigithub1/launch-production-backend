@@ -47,7 +47,6 @@ public class ProjectExperienceService {
     @Transactional
     public WorkspaceResponse start(Long studentId, String roadmapKey, String nodeKey) {
         Project project = requireProject(studentId, roadmapKey, nodeKey);
-        ProjectSyncService.requireUnlocked(project);
         ProjectWorkspace workspace = workspace(project);
         if ("NOT_STARTED".equals(workspace.getStatus())) workspace.setStatus("BUILDING");
         if ("NOT_STARTED".equals(project.getStatus())) project.setStatus("BUILDING");
@@ -58,7 +57,6 @@ public class ProjectExperienceService {
     @Transactional
     public WorkspaceResponse update(Long studentId, String roadmapKey, String nodeKey, WorkspaceUpdate request) {
         Project project = requireProject(studentId, roadmapKey, nodeKey);
-        ProjectSyncService.requireUnlocked(project);
         ProjectWorkspace workspace = workspace(project);
         Set<String> completed = new LinkedHashSet<>();
         Set<String> milestonesBefore = new LinkedHashSet<>(completed(workspace));
@@ -90,7 +88,6 @@ public class ProjectExperienceService {
         if (request == null) throw new IllegalArgumentException("Submission evidence is required");
         validator.requireValidUrls(request);
         Project project = requireProject(studentId, roadmapKey, nodeKey);
-        ProjectSyncService.requireUnlocked(project);
         ProjectWorkspace workspace = workspace(project);
 
         workspace.setRepositoryUrl(clean(request.repositoryUrl(), 1000));
