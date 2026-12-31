@@ -31,7 +31,7 @@ public class NotificationMapper {
 
     public NotificationResponse toResponse(Notification x) {
         return NotificationResponse.builder()
-                .id(x.getId())
+                .id(x.getId() == null ? null : String.valueOf(x.getId()))
                 .userId(x.getUserId())
                 .channel(x.getChannel())
                 .title(x.getTitle())

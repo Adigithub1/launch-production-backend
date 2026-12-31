@@ -1,40 +1,47 @@
-server: {port: 8080}
+server: {port: "${PORT:8080}"}
 spring:
   application: {name: api-gateway}
   cloud:
     gateway:
       routes:
         - id: auth-service
-          uri: lb://auth-service
-          predicates: [Path=/auth/**]
+          uri: ${AUTH_SERVICE_URL:lb://auth-service}
+          predicates: ["Path=/api/auth/**"]
         - id: student-service
-          uri: lb://student-service
-          predicates: [Path=/student/**]
+          uri: ${STUDENT_SERVICE_URL:lb://student-service}
+          predicates: ["Path=/api/student/**"]
         - id: billing-service
-          uri: lb://billing-service
-          predicates: [Path=/billing/**]
+          uri: ${BILLING_SERVICE_URL:lb://billing-service}
+          predicates: ["Path=/api/billing/**, /api/payments/**"]
         - id: learning-service
-          uri: lb://learning-service
-          predicates: [Path=/learning/**]
+          uri: ${LEARNING_SERVICE_URL:lb://learning-service}
+          predicates: ["Path=/api/learning/**"]
         - id: roadmap-service
-          uri: lb://roadmap-service
-          predicates: [Path=/roadmap/**]
+          uri: ${ROADMAP_SERVICE_URL:lb://roadmap-service}
+          predicates: ["Path=/api/roadmap/**"]
         - id: assessment-service
-          uri: lb://assessment-service
-          predicates: [Path=/assessment/**]
+          uri: ${ASSESSMENT_SERVICE_URL:lb://assessment-service}
+          predicates: ["Path=/api/assessment/**"]
         - id: interview-service
-          uri: lb://interview-service
-          predicates: [Path=/interview/**]
+          uri: ${INTERVIEW_SERVICE_URL:lb://interview-service}
+          predicates: ["Path=/api/interview/**, /api/interviews/**"]
         - id: project-service
-          uri: lb://project-service
-          predicates: [Path=/project/**]
+          uri: ${PROJECT_SERVICE_URL:lb://project-service}
+          predicates: ["Path=/api/project/**"]
         - id: placement-service
-          uri: lb://placement-service
-          predicates: [Path=/placement/**]
+          uri: ${PLACEMENT_SERVICE_URL:lb://placement-service}
+          predicates: ["Path=/api/placement/**"]
         - id: notification-service
-          uri: lb://notification-service
-          predicates: [Path=/notification/**]
+          uri: ${NOTIFICATION_SERVICE_URL:lb://notification-service}
+          predicates: ["Path=/api/notification/**"]
         - id: admin-service
-          uri: lb://admin-service
-          predicates: [Path=/admin/**]
-eureka.client.service-url.defaultZone: "${EUREKA_URL:http://localhost:8761/eureka}"
+          uri: ${ADMIN_SERVICE_URL:lb://admin-service}
+          predicates: ["Path=/api/admin/**"]
+        - id: tpo-service
+          uri: ${TPO_SERVICE_URL:lb://tpo-service}
+          predicates: ["Path=/api/tpo/**"]
+eureka:
+  client:
+    enabled: ${EUREKA_ENABLED:true}
+    service-url:
+      defaultZone: ${EUREKA_URL:http://localhost:8761/eureka}

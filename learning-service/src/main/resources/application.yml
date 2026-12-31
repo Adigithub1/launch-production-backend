@@ -50,7 +50,7 @@ launch:
   # NEW: AI tutor
   ai:
     gemini:
-	  api-key: ${GCP_API_KEY:}
+      api-key: ${GCP_API_KEY:}
       model: gemini-3.8-flash
     rate-limit-per-minute: 20
 

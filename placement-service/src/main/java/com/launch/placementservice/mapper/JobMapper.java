@@ -23,7 +23,7 @@ public class JobMapper {
 	}
 
 	public JobResponse toResponse(Job x) {
-		return JobResponse.builder().id(x.getId()).company(x.getCompany()).role(x.getRole()).location(x.getLocation())
+		return JobResponse.builder().id(x.getId() == null ? null : String.valueOf(x.getId())).company(x.getCompany()).role(x.getRole()).location(x.getLocation())
 				.mode(x.getMode()).packageRange(x.getPackageRange()).status(x.getStatus()).build();
 	}
 }

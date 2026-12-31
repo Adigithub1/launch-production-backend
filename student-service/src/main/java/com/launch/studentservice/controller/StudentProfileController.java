@@ -30,10 +30,6 @@ public class StudentProfileController {
 
 	 private final StudentProfileService service;
 
-	    public StudentProfileController(StudentProfileService service) {
-	        this.service = service;
-	    }
-	    
     @PostMapping
     public ResponseEntity<StudentProfileResponse> create(
             @Valid
